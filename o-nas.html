@@ -1,0 +1,478 @@
+<!doctype html><html lang="sl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gudzie — O nas</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet"><style>
+:root{--blue:#0066ff;--ink:#222;--line:#e9e9e9}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:white}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.promo{display:grid;grid-template-columns:repeat(3,1fr);background:#f3f3f3;text-align:center;font-size:11px;letter-spacing:.035em;padding:12px 2%}.promo strong{margin-right:7px}.nav{height:93px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}.nav-left,.nav-right{display:flex;gap:27px;align-items:center}.nav a{font-size:12px}.logo{font-size:36px;font-weight:800;letter-spacing:-2.6px;position:absolute;left:50%;transform:translateX(-50%)}.logo small{display:block;font-size:9px;letter-spacing:.07em;text-align:center;font-weight:400;margin-top:0}.iconbtn{border:0;background:none;font-size:20px}.menu-panel{display:none;position:absolute;top:93px;left:0;right:0;background:white;padding:35px 6%;box-shadow:0 12px 22px #0001;grid-template-columns:repeat(4,1fr);gap:30px}.nav:has(.shop-link:hover) .menu-panel,.menu-panel:hover{display:grid}.menu-panel h4{font-size:12px;text-transform:uppercase;letter-spacing:.1em}.menu-panel a{display:block;margin:13px 0;color:#555}.hero{position:relative;min-height:550px;background:var(--blue);display:flex;align-items:end;padding:70px 7%;color:#fff}.hero h1{font-size:clamp(45px,6.5vw,105px);line-height:.97;letter-spacing:-.055em;max-width:820px;margin:0 0 25px}.hero .eyebrow{font-size:12px;letter-spacing:.2em}.hero .btn{border-color:white;color:white}.btn{display:inline-flex;align-items:center;gap:26px;padding:15px 22px;border:1px solid #333;background:transparent;font-size:12px;transition:.25s}.btn:hover{background:#222;color:white}.hero .btn:hover{background:white;color:#222}.hero .dotrow{position:absolute;right:7%;bottom:35px;display:flex;gap:8px}.dot{width:7px;height:7px;border-radius:50%;border:1px solid white;background:transparent}.dot.active{background:white}.wrap{max-width:1450px;margin:auto;padding:0 5%}.intro{padding:88px 0 70px;display:flex;justify-content:space-between;gap:35px;align-items:start}.intro h2{font-size:clamp(32px,4vw,58px);font-weight:500;letter-spacing:-.05em;margin:0;max-width:510px}.intro p{font-size:15px;line-height:1.9;color:#777;max-width:480px;margin:0}.section{padding:55px 0 90px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:600}.small-link{font-size:12px;border-bottom:1px solid;padding-bottom:5px}.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}.product{min-width:0}.photo{background:var(--blue);aspect-ratio:4/5;position:relative;overflow:hidden}.photo:after{content:'';position:absolute;inset:0;background:#fff;opacity:0;transition:.3s}.product:hover .photo:after{opacity:.08}.tag{position:absolute;left:12px;top:12px;background:white;color:#222;padding:8px 10px;font-size:10px;z-index:1}.product h3{font-size:14px;font-weight:500;margin:16px 0 9px}.price{font-size:12px;color:#666}.price s{color:#aaa;margin-left:5px}.product .add{border:0;border-bottom:1px solid #222;background:none;padding:10px 0 4px;margin-top:10px;font-size:11px}.editorial{display:grid;grid-template-columns:1.15fr .85fr;min-height:550px;background:#f6f5f2}.editorial .visual{background:var(--blue);min-height:500px}.editorial .copy{padding:12%;display:flex;flex-direction:column;align-items:start;justify-content:center}.editorial h2{font-size:clamp(36px,4.2vw,68px);font-weight:500;letter-spacing:-.055em;line-height:1.1;margin:25px 0}.editorial p{color:#777;line-height:1.8;font-size:14px;margin:0 0 25px}.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.category .photo{aspect-ratio:1.05}.category h3{font-weight:500;font-size:19px;margin:15px 0}.services{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:55px;padding:70px 5%;max-width:1450px;margin:auto}.service-icon{font-size:28px;margin-bottom:22px}.services h3{font-size:17px;font-weight:500}.services p{font-size:13px;color:#777;line-height:1.8}.journal{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}.journal .photo{aspect-ratio:1.2}.journal h3{font-weight:500;font-size:19px;line-height:1.3}.footer{background:#f4f4f2;padding:70px 5% 25px;margin-top:40px}.footer-grid{max-width:1300px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:60px}.footer h3{font-size:14px;margin-bottom:24px}.footer a{display:block;font-size:13px;margin:13px 0;color:#666}.footer p{font-size:13px;color:#777;line-height:1.8}.newsletter{display:flex;border-bottom:1px solid #222;margin-top:30px}.newsletter input{border:0;background:transparent;padding:15px 0;width:100%;outline:0}.newsletter button{border:0;background:transparent;font-size:22px}.footline{max-width:1300px;margin:75px auto 0;border-top:1px solid #ddd;padding-top:22px;display:flex;justify-content:space-between;color:#777;font-size:11px}.mobile-toggle{display:none}.drawer{position:fixed;inset:0 auto 0 0;width:min(360px,85vw);background:white;z-index:40;transform:translateX(-105%);transition:.25s;box-shadow:0 0 30px #0002;padding:35px;display:flex;flex-direction:column;gap:24px}.drawer.open{transform:translateX(0)}.drawer a{font-size:17px}.close{align-self:end;border:0;background:none;font-size:25px}.notice{position:fixed;right:20px;bottom:20px;background:#222;color:white;padding:14px 20px;font-size:12px;z-index:50;display:none}.notice.show{display:block}@media(max-width:850px){.promo{grid-template-columns:1fr}.promo span:not(:first-child){display:none}.nav{height:75px;padding:0 5%}.nav-left{display:none}.mobile-toggle{display:block}.logo{font-size:29px}.logo small{font-size:7px}.nav-right{gap:10px}.hero{min-height:480px;padding:55px 6%}.intro{display:block;padding:65px 0}.intro p{margin-top:25px}.products{grid-template-columns:repeat(2,1fr);gap:14px}.editorial{grid-template-columns:1fr}.editorial .visual{min-height:380px}.editorial .copy{padding:70px 7%}.categories{grid-template-columns:repeat(2,1fr);gap:15px}.services{grid-template-columns:1fr;gap:20px}.journal{grid-template-columns:1fr 1fr}.journal article:first-child{grid-column:span 2}.footer-grid{grid-template-columns:1fr;gap:30px}.footline{margin-top:40px}}@media(max-width:480px){.nav-right .search{display:none}.hero{min-height:440px}.section{padding:35px 0 65px}.intro h2{font-size:37px}.products{gap:12px}.product h3{font-size:12px}.categories h3{font-size:15px}.editorial .visual{min-height:300px}}
+
+/* V2: richer visual rhythm and functional preview */
+:root{--blue:#0066ff}.nav{height:86px}.menu-panel{top:86px}.logo{font-weight:800}.hero{min-height:660px}.hero h1{max-width:1000px;font-weight:500}.section{padding-top:68px}.products{row-gap:42px}.product .photo{cursor:pointer}.product .photo::before{content:"";position:absolute;inset:18px;border:1px solid #ffffff36;opacity:0;transition:opacity .3s}.product:hover .photo::before{opacity:1}.product .add{transition:opacity .2s}.product .add:hover{opacity:.5}.category{display:block}.category .photo{transition:filter .25s}.category:hover .photo{filter:brightness(1.1)}.small-link:hover{opacity:.55}.footer a:hover,.menu-panel a:hover{color:var(--blue)}.search-modal{display:none;position:fixed;inset:0;background:#fff;z-index:100;padding:9vh max(5vw,20px)}.search-modal.open{display:block}.search-modal .searchbox{width:100%;border:0;border-bottom:1px solid #333;font-size:clamp(25px,4vw,60px);padding:20px 0;outline:none}.search-modal .exit{position:absolute;right:5%;top:30px;border:0;background:transparent;font-size:32px;cursor:pointer}.search-modal .result{margin-top:35px;display:grid;gap:15px}.search-modal .result a{border-bottom:1px solid #eee;padding:12px 0}.drawer a:hover{color:var(--blue)}@media(max-width:850px){.hero{min-height:520px}.nav{height:75px}.products{row-gap:24px}}@media(max-width:480px){.hero{min-height:460px}}
+
+/* V3: typography, motion, and interaction refinement */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+body{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.nav a,.footer a,.small-link{transition:opacity .28s var(--ease),color .28s var(--ease)}
+.nav a:hover,.footer a:hover{opacity:.52}
+.logo{font-weight:750;letter-spacing:-.075em}
+.hero{overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(0,0,0,.14),transparent 65%);pointer-events:none}
+.hero>*{position:relative}
+.hero h1{font-weight:500;letter-spacing:-.065em;line-height:1.01;animation:hero-in 1.1s var(--ease) both}
+.hero .eyebrow,.hero .btn{animation:hero-in 1s .16s var(--ease) both}
+@keyframes hero-in{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+.section-head .eyebrow{font-size:11px;letter-spacing:.19em}
+.intro h2,.editorial h2{font-weight:400;letter-spacing:-.065em}
+.photo{isolation:isolate}
+.photo:after{background:rgba(255,255,255,.12);opacity:0!important;transform:translateY(101%);transition:transform .65s var(--ease)}
+.product:hover .photo:after,.category:hover .photo:after,.journal article:hover .photo:after{transform:translateY(0)}
+.product,.category,.journal article{transition:transform .5s var(--ease)}
+.product:hover,.category:hover,.journal article:hover{transform:translateY(-5px)}
+.product .photo,.category .photo,.journal .photo{transition:filter .6s var(--ease)}
+.product:hover .photo,.category:hover .photo,.journal article:hover .photo{filter:brightness(1.08)}
+.btn{transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease)}
+.btn:hover{transform:translateY(-3px)}
+.menu-panel{display:grid;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-10px);transition:opacity .28s ease,transform .35s var(--ease),visibility .28s}
+.nav:has(.shop-link:hover) .menu-panel,.nav:has(.shop-link:focus-visible) .menu-panel,.menu-panel:hover,.menu-panel:focus-within{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.section-head .small-link{position:relative;text-decoration:none;border:0}
+.section-head .small-link:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform-origin:right;transition:transform .35s var(--ease)}
+.section-head .small-link:hover:after{transform:scaleX(0);transform-origin:left}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+@media(max-width:850px){.menu-panel{display:none}.reveal{transform:translateY(16px)}}
+
+/* Typography confirmed by user: Helvetica for sans-serif, Merriweather for serif. */
+html,body,button,input,textarea,select{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+body{font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,h5,h6{font-family:inherit}
+.serif,.font-serif,[data-font="serif"]{font-family:"Merriweather",Georgia,serif}
+
+/* V4 — proportion and type scale pass, desktop-first */
+:root{--page-gutter:clamp(22px,4.4vw,84px);--section-space:clamp(60px,7vw,118px)}
+.promo{min-height:39px;align-items:center;padding:9px var(--page-gutter);font-size:10px;line-height:1.3;letter-spacing:.015em}
+.nav{height:82px;padding:0 var(--page-gutter)}.menu-panel{top:82px}
+.nav-left,.nav-right{gap:clamp(15px,2vw,32px)}.nav a{font-size:12px;letter-spacing:.005em}
+.logo{font-size:35px;letter-spacing:-.07em;line-height:.95}.logo small{font-size:9px;letter-spacing:.015em;line-height:1.6}
+.hero{min-height:clamp(510px,48vw,760px);padding:clamp(45px,5vw,90px) var(--page-gutter)}
+.hero h1{font-size:clamp(50px,5.8vw,94px);line-height:1.03;letter-spacing:-.052em;font-weight:400;max-width:970px;margin:0 0 28px}
+.hero .eyebrow{font-size:11px;letter-spacing:.13em;margin-bottom:15px}
+.wrap{max-width:none;padding:0 var(--page-gutter)}
+.intro{padding:clamp(78px,8vw,136px) 0 clamp(65px,7vw,112px);gap:clamp(45px,7vw,140px)}
+.intro h2{font-family:"Merriweather",Georgia,serif;font-size:clamp(32px,3.2vw,54px);font-weight:400;letter-spacing:-.04em;line-height:1.25;max-width:660px}
+.intro p{font-size:15px;line-height:1.8;max-width:540px}
+.section{padding:var(--section-space) 0 clamp(70px,7vw,120px)}
+.section-head{margin-bottom:30px}.section-head .eyebrow{font-size:12px;letter-spacing:.09em;font-weight:500}
+.small-link{font-size:12px;letter-spacing:.01em}
+.products{gap:clamp(14px,1.8vw,30px);row-gap:clamp(35px,4vw,66px)}
+.photo{aspect-ratio:4/5}.product h3{font-size:15px;line-height:1.4;letter-spacing:0;font-weight:400;margin:15px 0 7px}
+.price{font-size:13px;line-height:1.5}.product .add{font-size:11px}
+.editorial{grid-template-columns:1.1fr .9fr;min-height:clamp(500px,46vw,750px)}
+.editorial .visual{min-height:500px}.editorial .copy{padding:clamp(45px,7vw,135px)}
+.editorial h2{font-family:"Merriweather",Georgia,serif;font-size:clamp(32px,3.3vw,58px);font-weight:400;line-height:1.22;letter-spacing:-.045em}
+.editorial p{font-size:15px;line-height:1.8}
+.categories{gap:clamp(15px,2vw,34px)}.category h3{font-size:17px;line-height:1.4;font-weight:400}
+.services{max-width:none;padding:clamp(65px,7vw,110px) var(--page-gutter);gap:clamp(30px,5vw,90px)}
+.services h3{font-size:18px;font-weight:400}.services p{font-size:14px}
+.journal{gap:clamp(15px,2vw,32px)}.journal h3{font-size:18px;font-weight:400;line-height:1.45}
+.footer{padding:clamp(65px,7vw,115px) var(--page-gutter) 25px}.footer-grid,.footline{max-width:none}
+.footer h3{font-weight:500;letter-spacing:.02em}
+@media(max-width:850px){
+.nav{height:74px}.menu-panel{top:74px}
+.hero{min-height:520px;padding:60px 6%}.hero h1{font-size:clamp(44px,8vw,70px)}
+.intro{display:block;padding:75px 0}.intro h2{font-size:clamp(31px,5.5vw,47px)}.intro p{margin-top:28px}
+.section{padding:65px 0 75px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;row-gap:36px}
+.editorial{grid-template-columns:1fr}.editorial .visual{min-height:400px}.editorial .copy{padding:70px 7%}
+.services{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.promo{min-height:34px}.nav{height:68px}.logo{font-size:28px}.logo small{font-size:7px}
+.hero{min-height:440px;padding:50px 6%}.hero h1{font-size:clamp(40px,11vw,55px);line-height:1.06}
+.wrap{padding:0 5%}.intro{padding:65px 0}.intro h2{font-size:33px}
+.section{padding:52px 0 65px}.section-head .eyebrow{font-size:11px}
+.products{gap:12px;row-gap:28px}.product h3{font-size:13px}.price{font-size:12px}
+.editorial .visual{min-height:310px}.editorial .copy{padding:60px 6%}.editorial h2{font-size:34px}
+.categories{grid-template-columns:repeat(2,minmax(0,1fr))}.category h3{font-size:14px}
+.journal{grid-template-columns:1fr 1fr}.journal h3{font-size:15px}
+}
+
+/* V5 — calibrated against supplied 1651 × 928 reference screenshot (viewport width 1636). */
+.promo{display:flex;align-items:center;justify-content:center;height:64px;min-height:64px;background:#ededed;padding:0 20px;font-size:14px;letter-spacing:0;color:#171717}
+.promo span{display:flex;align-items:center;gap:9px}.promo strong{font-family:"Merriweather",Georgia,serif;font-size:14px;font-weight:700;margin:0}.promo i{height:18px;width:1px;background:#bbb;display:inline-block}
+.nav{height:130px;padding:0 4%;position:relative;top:auto;border:0;background:#fafafa}.menu-panel{top:130px}
+.nav-left{gap:36px}.nav a{font-size:17px;letter-spacing:-.025em}.nav-left a{font-weight:400}.nav-right{gap:27px}.nav-right .iconbtn{font-size:24px}
+.logo{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:25px!important;font-weight:800!important;letter-spacing:-.075em!important;line-height:1;position:absolute;left:50%;transform:translateX(-50%)}
+.cart{display:flex;align-items:center;gap:8px}.cart #count{display:inline-flex;align-items:center;justify-content:center;background:#151515;color:white;border-radius:50%;font-size:10px!important;width:19px;height:19px;font-weight:700}
+.hero{min-height:clamp(530px,43vw,720px);padding:0 4%;display:flex;align-items:center;justify-content:center;text-align:center;background:#0066ff}
+.hero:before{display:none}.hero>div:first-child{width:100%;max-width:1350px}
+.hero h1{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:clamp(44px,4.6vw,78px);font-weight:700;line-height:1.2;letter-spacing:-.048em;max-width:none;margin:0 0 54px;white-space:normal}
+.hero h1 em{font-family:"Merriweather",Georgia,serif;font-weight:400;font-style:italic;letter-spacing:-.065em}
+.hero .btn{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;border:0;background:transparent;color:white;padding:8px 12px;font-size:14px;font-weight:700;letter-spacing:.025em;gap:0}
+.hero .btn:hover{background:transparent;color:white;opacity:.65}
+.hero .dotrow{bottom:28px}.hero .eyebrow{display:none}
+@media(max-width:850px){.promo{height:44px;min-height:44px;font-size:11px}.promo strong{font-size:11px}.nav{height:82px;padding:0 5%}.nav a{font-size:14px}.logo{font-size:24px!important}.hero{min-height:510px}.hero h1{font-size:clamp(40px,7vw,60px);margin-bottom:32px}}
+@media(max-width:480px){.nav{height:74px}.hero{min-height:430px;padding:35px 5%}.hero h1{font-size:clamp(37px,10vw,49px);line-height:1.25}.hero h1 em{display:inline}.promo{font-size:10px}.promo strong{font-size:10px}}
+
+/* Precise outline icons in the header */
+.nav-right .iconbtn{display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;color:#111;background:transparent}
+.nav-right .iconbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round}
+.nav-right .cart svg{width:23px;height:23px;stroke-width:1.9}
+.nav-right .cart{gap:9px}
+@media(max-width:850px){.nav-right .iconbtn svg{width:21px;height:21px}}
+
+/* Gudzie brand identity */
+.logo{display:flex;align-items:center;justify-content:center;width:clamp(125px,11vw,175px);height:auto;line-height:0}
+.logo img{display:block;width:100%;height:auto;max-height:62px;object-fit:contain}
+.footer-grid{grid-template-columns:1fr 1fr 1.5fr;align-items:start}
+.footer-brand{display:flex;align-items:flex-start;padding-top:2px}
+.footer-brand a{display:block;margin:0;width:clamp(155px,15vw,240px);line-height:0}
+.footer-brand img{width:100%;height:auto;display:block}
+@media(max-width:850px){.logo{width:135px}.footer-grid{grid-template-columns:1fr}.footer-brand a{width:185px}}
+@media(max-width:480px){.logo{width:115px}}
+
+/* Logo dimensions matched to HDIZAJN reference proportions. */
+.nav .logo{width:80px!important;max-width:80px!important}
+.nav .logo img{width:100%;height:auto;max-height:none}
+.footer-brand a{width:120px!important;max-width:120px!important}
+.footer-brand img{width:100%;height:auto}
+@media(max-width:850px){.nav .logo{width:80px!important}.footer-brand a{width:120px!important}}
+
+/* Header navigation — Helvetica Thin, 15% smaller */
+.nav-left a{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-weight:300;font-size:15.1725px;letter-spacing:normal}
+@media(max-width:850px){.nav-left a{font-size:12px}}
+
+/* Only the cart icon remains on the right; lighter outline. */
+.nav-right .cart svg{stroke-width:1.35!important}
+
+/* Reference-aligned service benefits and clean white footer */
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(35px,5vw,95px);padding:105px 4.4% 100px;max-width:none;border-top:0;border-bottom:0;margin:0;background:#fafafa}
+.services article{display:grid;grid-template-columns:94px minmax(0,1fr);gap:24px;align-items:start}
+.services .service-icon{margin:0;width:62px;height:62px;font-size:0}
+.services .service-icon svg{display:block;width:62px;height:62px;fill:none;stroke:#171717;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.services h3{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:23px;font-weight:500;line-height:1.35;margin:0 0 30px}
+.services p{font-size:19px;font-weight:300;line-height:1.65;color:#6b6b6b;margin:0}
+.footer{background:#fafafa!important;margin-top:0;padding:175px 4.3% 36px;min-height:680px;border-top:1px solid #e5e5e5}
+.footer-grid{max-width:none;display:grid;grid-template-columns:1.15fr 1fr 1.15fr;gap:clamp(40px,5vw,100px);align-items:start}
+.footer-brand a{width:120px!important;max-width:120px!important;margin:0}
+.footer-grid h3{font-size:18px;font-weight:400;letter-spacing:0;margin:0 0 16px}
+.footer-grid a:not(.footer-brand a){font-size:18px;color:#161616;margin:0 0 14px;font-weight:300;line-height:1.3}
+.footer-grid>div:last-child h3{font-size:40px;font-weight:700;letter-spacing:-.04em;margin:0 0 22px}
+.footer-grid p{font-size:18px;line-height:1.65;font-weight:300;color:#6b6b6b;max-width:570px}
+.footer .newsletter{margin-top:30px;border:0;display:block}
+.footer .newsletter input{display:block;max-width:350px;padding:12px 0;border-bottom:1px solid #bbb;font-size:15px}
+.footer .newsletter button{display:block;margin-top:17px;padding:0 0 6px;font-size:16px;font-weight:600;border-bottom:1px solid #111;cursor:pointer}
+.footline{border-top:0;margin-top:170px;padding-top:0;font-size:15px;color:#111}
+@media(max-width:1000px){.services{gap:25px;padding:70px 4%}.services article{grid-template-columns:55px 1fr;gap:15px}.services .service-icon,.services .service-icon svg{width:44px;height:44px}.services h3{font-size:18px;margin-bottom:15px}.services p{font-size:15px}.footer{padding:100px 4% 30px;min-height:0}.footer-grid{gap:35px}.footer-grid>div:last-child h3{font-size:30px}.footer-grid a:not(.footer-brand a){font-size:15px}.footer-grid p{font-size:15px}.footline{margin-top:110px}}
+@media(max-width:700px){.services{grid-template-columns:1fr;gap:38px;padding:65px 6%}.services article{grid-template-columns:60px 1fr;gap:18px}.services .service-icon,.services .service-icon svg{width:48px;height:48px}.footer{padding:80px 6% 30px}.footer-grid{grid-template-columns:1fr;gap:55px}.footer-grid>div:last-child h3{font-size:32px}.footline{margin-top:95px}}
+
+/* Restore original compact type scale and icon proportions; retain refreshed layout. */
+.services{padding:clamp(65px,7vw,110px) var(--page-gutter);gap:clamp(30px,5vw,90px)}
+.services article{grid-template-columns:45px minmax(0,1fr);gap:18px}
+.services .service-icon,.services .service-icon svg{width:34px;height:34px}
+.services .service-icon svg{stroke-width:2.2}
+.services h3{font-size:18px;font-weight:400;line-height:1.4;margin:0 0 14px}
+.services p{font-size:14px;line-height:1.8}
+.footer{padding:clamp(65px,7vw,115px) var(--page-gutter) 25px;min-height:0}
+.footer-grid h3{font-size:14px;font-weight:500;letter-spacing:.02em;margin:0 0 24px}
+.footer-grid a:not(.footer-brand a){font-size:13px;margin:13px 0}
+.footer-grid>div:last-child h3{font-size:14px;font-weight:500;letter-spacing:.02em;margin:0 0 24px}
+.footer-grid p{font-size:13px;line-height:1.8}
+.footer .newsletter input{font-size:13px}
+.footer .newsletter button{font-size:13px}
+.footline{margin-top:75px;font-size:11px}
+@media(max-width:1000px){.services article{grid-template-columns:40px minmax(0,1fr);gap:15px}.services .service-icon,.services .service-icon svg{width:30px;height:30px}.services h3{font-size:18px}.services p{font-size:14px}.footer-grid>div:last-child h3{font-size:14px}.footer-grid a:not(.footer-brand a),.footer-grid p{font-size:13px}.footline{margin-top:55px}}
+@media(max-width:700px){.services{padding:65px 6%}.services article{grid-template-columns:40px minmax(0,1fr)}.footer{padding:80px 6% 25px}}
+
+/* Match lower-section typography to the promo message (Helvetica Regular). */
+.services h3,.services p,.footer h3,.footer p,.footer a,.footer input,.footer button,.footline{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif!important;font-weight:400!important;letter-spacing:normal!important}
+
+/* Unified Helvetica Regular across navigation and all sans-serif UI text. Keep intentionally serif Merriweather elements. */
+body,button,input,textarea,select,.nav-left a,.drawer a,.menu-panel a,.services h3,.services p,.footer h3,.footer p,.footer a,.footer input,.footer button,.footline{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif!important;letter-spacing:normal!important}
+.nav-left a,.drawer a,.menu-panel a{font-weight:400!important}
+
+.product-meta{font-size:11px;line-height:1.55;color:#777;margin:9px 0 2px}.product .photo{background:#0066ff}
+
+/* One-row product carousel; keep existing product card styling */
+.product-carousel{width:100%;min-width:0;overflow:hidden}
+.product-carousel .products{display:flex!important;flex-wrap:nowrap!important;gap:clamp(14px,1.8vw,30px)!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-ms-overflow-style:none;scroll-behavior:smooth;overscroll-behavior-x:contain}
+.product-carousel .products::-webkit-scrollbar{display:none}
+.product-carousel .product{flex:0 0 calc((100% - 3 * clamp(14px,1.8vw,30px))/4);min-width:0;scroll-snap-align:start}
+.carousel-controls{display:flex;justify-content:flex-end;gap:12px;margin-top:22px}
+.carousel-controls button{display:grid;place-items:center;width:38px;height:38px;border:1px solid #222;border-radius:50%;background:transparent;color:#111;font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:20px;cursor:pointer;transition:background .2s,color .2s}
+.carousel-controls button:hover{background:#111;color:#fff}
+@media(max-width:850px){.product-carousel .product{flex-basis:calc((100% - clamp(14px,1.8vw,30px))/2)}}
+@media(max-width:520px){.product-carousel .product{flex-basis:78%}}
+
+/* Smooth, uninterrupted automatic product ticker (no arrows) */
+.product-carousel .products{scroll-snap-type:none!important;scroll-behavior:auto!important}
+.product-carousel .product{scroll-snap-align:none!important}
+.carousel-controls{display:none!important}
+@media(prefers-reduced-motion:reduce){.product-carousel .products{scroll-snap-type:x mandatory!important}}
+
+/* Gentle right-edge reveal as cards enter the continuously moving strip */
+.product-carousel{-webkit-mask-image:none;mask-image:none;overflow:hidden}
+
+/* Product carousel: hard edge only, no fade, blur, overlay or brightness effect. */
+.product-carousel,.product-carousel .products,.product-carousel .product,.product-carousel .photo{-webkit-mask:none!important;mask:none!important;filter:none!important;backdrop-filter:none!important}
+.product-carousel{overflow:hidden!important}
+.product-carousel .products{overflow-x:auto!important;scroll-behavior:auto!important}
+.product-carousel .product .photo::before,.product-carousel .product .photo::after{display:none!important;content:none!important}
+.product-carousel .product:hover .photo{filter:none!important;transform:none!important}
+
+/* Slider cards must enter horizontally as a complete static unit. */
+.product-carousel .product,.product-carousel .product:hover{transform:none!important;translate:none!important;animation:none!important;transition:none!important;opacity:1!important}
+.product-carousel .product .photo,.product-carousel .product:hover .photo{transform:none!important;translate:none!important;animation:none!important;transition:none!important;opacity:1!important}
+.product-carousel .product .photo::before,.product-carousel .product .photo::after{display:none!important}
+
+/* True conveyor-belt marquee: move the entire track, never scroll/reveal individual cards. */
+.product-carousel{overflow:hidden!important;position:relative;isolation:isolate}
+.product-carousel .products{display:flex!important;flex-wrap:nowrap!important;width:100%!important;overflow:visible!important;scroll-snap-type:none!important;scroll-behavior:auto!important;will-change:transform;transition:none!important;animation:none!important;transform:translate3d(0,0,0)}
+.product-carousel .product{flex-shrink:0!important;contain:layout style;backface-visibility:hidden}
+
+/* Matching typography for both product section headings */
+#posebna .section-head .eyebrow,#posebna .section-head .small-link{font-size:12px!important}
+
+/* Proportion alignment pass: consistent gutters, column rhythm and responsive scale. */
+:root{--page-gutter:clamp(22px,4vw,76px)}
+.nav{padding-inline:var(--page-gutter)}
+.wrap{padding-inline:var(--page-gutter)}
+.hero{padding-inline:var(--page-gutter)}
+.services,.footer{padding-left:var(--page-gutter);padding-right:var(--page-gutter)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;column-gap:clamp(35px,6vw,110px);padding-top:clamp(72px,7vw,112px);padding-bottom:clamp(62px,6vw,96px)}
+.intro h2,.intro p{max-width:none}
+.intro p{margin:0}
+.section{padding-top:clamp(52px,5vw,82px);padding-bottom:clamp(70px,7vw,110px)}
+.section-head{margin-bottom:clamp(22px,2.1vw,34px)}
+#posebna .section-head .eyebrow,#posebna .section-head .small-link{font-size:12px!important;line-height:1.5}
+.product-carousel .products{gap:clamp(14px,1.8vw,30px)!important}
+.product-carousel .product{flex-basis:calc((100% - 3 * clamp(14px,1.8vw,30px))/4)}
+@media(max-width:850px){
+ :root{--page-gutter:5vw}
+ .intro{grid-template-columns:1fr;gap:24px;padding-block:65px}
+ .intro p{margin:0}
+ .product-carousel .product{flex-basis:calc((100% - clamp(14px,1.8vw,30px))/2)}
+}
+@media(max-width:520px){
+ :root{--page-gutter:5vw}
+ .intro{padding-block:55px;gap:20px}
+ .section{padding-block:45px 70px}
+ .product-carousel .product{flex-basis:78%}
+}
+
+/* HDizajn reference: centered editorial typography and spacious vertical rhythm.
+   Keep Gudzie section order, navigation, cart, and conveyor carousel intact. */
+:root{--reference-gutter:clamp(24px,4.1vw,76px)}
+.wrap{padding-inline:var(--reference-gutter)}
+.hero{min-height:clamp(570px,43.5vw,760px);padding-inline:var(--reference-gutter)}
+.hero h1{font-size:clamp(43px,4.5vw,76px);line-height:1.18;letter-spacing:-.045em;margin-bottom:42px}
+.hero h1 em{letter-spacing:-.055em}
+.intro{display:flex!important;flex-direction:column;align-items:center!important;justify-content:center!important;text-align:center;gap:20px!important;padding:clamp(110px,10vw,185px) 0 clamp(125px,11vw,195px)!important}
+.intro h2{font-family:"Merriweather",Georgia,serif;font-size:clamp(28px,2.6vw,42px);line-height:1.3;letter-spacing:-.035em;font-weight:400;max-width:720px;margin:0 auto}
+.intro p{font-size:clamp(14px,1.1vw,17px);line-height:1.65;color:#555;max-width:630px;margin:0 auto!important}
+#posebna{padding-top:clamp(35px,4vw,65px);padding-bottom:clamp(115px,12vw,210px)}
+#posebna .section-head{margin-bottom:clamp(34px,3vw,56px)}
+#posebna .section-head .eyebrow,#posebna .section-head .small-link{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:12px!important;font-weight:400;letter-spacing:.015em;line-height:1.45}
+.product h3{font-size:clamp(13px,1.05vw,16px);font-weight:400;line-height:1.4;margin:19px 0 7px}
+.product .price{font-size:clamp(12px,.95vw,14px);line-height:1.5}
+.product .add{font-size:11px;margin-top:13px}
+.editorial{grid-template-columns:1fr!important;background:#fff;min-height:0}
+.editorial .visual{min-height:clamp(450px,54vw,880px);width:calc(100% - 2 * var(--reference-gutter));margin-inline:auto}
+.editorial .copy{padding:clamp(45px,5vw,85px) var(--reference-gutter) clamp(95px,9vw,155px);display:flex;align-items:flex-start;max-width:1000px}
+.editorial h2{font-size:clamp(30px,3vw,50px);line-height:1.25;margin:20px 0}
+.editorial p{max-width:750px;font-size:clamp(14px,1.05vw,17px);line-height:1.7}
+.services{padding-top:clamp(85px,9vw,150px);padding-bottom:clamp(85px,9vw,150px)}
+.footer{padding-top:clamp(95px,10vw,165px)}
+@media(max-width:850px){
+ .hero{min-height:510px}
+ .intro{padding:90px 0 110px!important;gap:18px!important}
+ .intro h2{font-size:clamp(27px,4.5vw,38px)}
+ .intro p{font-size:14px}
+ #posebna{padding-bottom:100px}
+ .editorial .visual{min-height:380px}
+ .editorial .copy{padding:45px 5% 90px}
+}
+@media(max-width:520px){
+ .hero{min-height:430px}
+ .hero h1{font-size:clamp(35px,9vw,47px);margin-bottom:28px}
+ .intro{padding:75px 0 85px!important}
+ .intro h2{font-size:27px}
+ #posebna{padding-top:35px;padding-bottom:85px}
+ #posebna .section-head{margin-bottom:26px}
+ .editorial .visual{min-height:300px}
+ .editorial .copy{padding:35px 5% 75px}
+}
+
+/* GUDZIE landing refresh — retain existing product conveyor and header layout. */
+.promo{display:flex!important;justify-content:center;align-items:center;position:relative;min-height:39px;overflow:hidden;padding:0 var(--reference-gutter);text-align:center}
+.promo-rotation{position:relative;width:100%;height:39px;display:flex;align-items:center;justify-content:center}
+.promo-slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:7px;opacity:0;transform:translateY(11px);transition:opacity .5s ease,transform .55s cubic-bezier(.22,1,.36,1);white-space:normal;pointer-events:none;font-size:11px}
+.promo-slide.is-active{opacity:1;transform:translateY(0)}.promo-slide.is-leaving{opacity:0;transform:translateY(-11px)}.promo-slide strong{margin:0;font-weight:600}
+.package-visual{background:#e7e2d9!important;color:#252320;display:flex;align-items:center;justify-content:center;text-align:center;padding:6vw}
+.package-visual-inner{display:flex;flex-direction:column;align-items:center;gap:clamp(30px,5vw,75px)}
+.package-visual-title{font-family:"Merriweather",Georgia,serif;font-size:clamp(42px,6vw,100px);font-weight:400;line-height:1.3;letter-spacing:-.06em}.package-visual-title em{font-weight:300}
+.package-visual-note{font-size:11px;letter-spacing:.17em}.package-copy{max-width:1100px!important;width:100%}
+.package-copy>p{max-width:720px!important}.package-options{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0 42px}
+.package-option{display:flex;align-items:center;gap:22px;border-top:1px solid #d7d7d7;border-bottom:1px solid #d7d7d7;padding:26px 0}
+.package-number{font-family:"Merriweather",Georgia,serif;font-size:clamp(38px,4vw,62px);line-height:1;color:#888}.package-option h3,.package-custom h3{font-size:17px;font-weight:400;margin:0 0 9px}.package-option p,.package-styles p,.package-custom p{font-size:13px!important;line-height:1.65!important;color:#777;margin:0!important}
+.package-styles{width:100%;border-bottom:1px solid #ddd;padding-bottom:32px}.package-style-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}.package-style-grid>div{padding:24px;background:#f6f5f2;min-height:120px}.package-style-grid strong{font-size:13px;font-weight:500;letter-spacing:.08em}.package-style-grid p{margin-top:12px!important}
+.package-custom{padding-top:35px;max-width:680px}.package-custom .btn{margin-top:23px}.services{gap:clamp(20px,4vw,70px)}.services .service-icon svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:850px){.promo-slide{font-size:10px}.package-options{grid-template-columns:1fr;gap:0}.package-option{padding:20px 0}.package-style-grid{gap:12px}}
+@media(max-width:520px){.promo-slide{flex-direction:column;gap:2px;font-size:10px}.package-visual{padding:30px}.package-visual-title{font-size:clamp(37px,10vw,55px)}.package-style-grid{grid-template-columns:1fr}.package-visual-inner{gap:34px}}
+@media(prefers-reduced-motion:reduce){.promo-slide{transition:none}}
+
+/* GUDZIE HDizajn-aligned editorial: imagery first, generous spacing, no boxed information cards. */
+.promo{height:64px;min-height:64px}.promo-rotation{height:100%}.promo-slide{opacity:0;visibility:hidden;transform:translateY(14px);animation:gudzie-promo-cycle 12s infinite;transition:none!important}.promo-slide:nth-child(1){animation-delay:0s}.promo-slide:nth-child(2){animation-delay:4s}.promo-slide:nth-child(3){animation-delay:8s}
+@keyframes gudzie-promo-cycle{0%{opacity:0;visibility:visible;transform:translateY(12px)}5%,28%{opacity:1;visibility:visible;transform:translateY(0)}33%,100%{opacity:0;visibility:hidden;transform:translateY(-12px)}}
+.gudzie-packages{display:block!important;background:white}.gudzie-package-hero{background:#f0eee9!important;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:clamp(24px,5vw,85px);min-height:clamp(400px,51vw,780px)!important}.package-image-row{width:min(100%,1160px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,2vw,34px);align-items:center}.package-card-image{aspect-ratio:3/4.1;background-color:#e5e1d8;background-size:cover;background-position:center;box-shadow:0 16px 36px #00000012}.package-card-image:nth-child(1){transform:rotate(-7deg) translateY(14px)}.package-card-image:nth-child(2){transform:rotate(4deg) translateY(-20px)}.package-card-image:nth-child(3){transform:rotate(-3deg) translateY(22px)}.package-card-image:nth-child(4){transform:rotate(7deg) translateY(-12px)}
+.gudzie-package-intro{max-width:900px!important;padding:clamp(65px,7vw,115px) var(--reference-gutter) clamp(55px,6vw,95px)!important;align-items:center!important;text-align:center;margin:auto}.gudzie-package-intro h2{font-family:"Merriweather",Georgia,serif;font-size:clamp(29px,3vw,46px);font-weight:400;letter-spacing:-.045em}.gudzie-package-intro p{max-width:670px!important;margin:0 auto!important}
+.gudzie-package-grid{width:calc(100% - 2 * var(--reference-gutter));max-width:1450px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,30px)}.gudzie-package-tile{min-width:0}.gudzie-tile-image{aspect-ratio:4/5;background-color:#f0eee9;background-position:center;background-size:cover;transition:transform .65s ease}.gudzie-package-tile{overflow:hidden}.gudzie-package-tile:hover .gudzie-tile-image{transform:scale(1.025)}.gudzie-tile-info{padding:23px 0 0}.gudzie-tile-info span{font-size:10px;color:#999;letter-spacing:.09em}.gudzie-tile-info h3{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:clamp(15px,1.4vw,20px);font-weight:400;letter-spacing:-.02em;margin:12px 0 8px}.gudzie-tile-info p{font-size:13px;color:#777;line-height:1.7;margin:0}
+.gudzie-bulk{max-width:1450px;width:calc(100% - 2 * var(--reference-gutter));margin:clamp(95px,10vw,170px) auto clamp(100px,10vw,170px);padding-top:clamp(40px,5vw,80px);border-top:1px solid #ddd;display:flex;align-items:end;justify-content:space-between;gap:40px}.gudzie-bulk h2{font-family:"Merriweather",Georgia,serif;font-size:clamp(28px,3vw,47px);font-weight:400;letter-spacing:-.045em;margin:22px 0}.gudzie-bulk p{max-width:640px;font-size:15px;line-height:1.8;color:#777}.gudzie-bulk .btn{flex-shrink:0;margin-bottom:10px}
+@media(max-width:850px){.promo{height:44px;min-height:44px}.gudzie-package-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.gudzie-bulk{align-items:start;flex-direction:column}.gudzie-package-hero{min-height:420px!important}}
+@media(max-width:520px){.promo-slide{font-size:10px}.gudzie-package-hero{min-height:300px!important;padding:25px 15px}.package-image-row{gap:6px}.gudzie-package-intro{padding:65px 5% 50px!important}.gudzie-package-grid{gap:12px;row-gap:35px}.gudzie-tile-info{padding-top:14px}.gudzie-tile-info h3{font-size:15px}.gudzie-tile-info p{font-size:12px}.gudzie-bulk{margin:75px auto 95px}}
+@media(prefers-reduced-motion:reduce){.promo-slide{animation:none!important;opacity:0!important;visibility:hidden!important}.promo-slide:first-child{opacity:1!important;visibility:visible!important;transform:none!important}}
+
+/* Final correction: avoid inherited !important opacity and mobile span hiding in the promo. */
+.promo .promo-rotation .promo-slide{display:flex!important;opacity:0;visibility:hidden;animation:gudzie-promo-visible 12s linear infinite!important;transform:translateY(12px)}
+.promo .promo-rotation .promo-slide:nth-child(1){animation-delay:0s!important}.promo .promo-rotation .promo-slide:nth-child(2){animation-delay:-8s!important}.promo .promo-rotation .promo-slide:nth-child(3){animation-delay:-4s!important}
+@keyframes gudzie-promo-visible{0%{opacity:0;visibility:visible;transform:translateY(10px)}4%,29%{opacity:1;visibility:visible;transform:translateY(0)}33%,100%{opacity:0;visibility:hidden;transform:translateY(-10px)}}
+.gudzie-packages .gudzie-package-intro{padding-top:clamp(70px,8vw,130px)!important}
+@media(prefers-reduced-motion:reduce){.promo .promo-rotation .promo-slide{animation:none!important;opacity:0!important;visibility:hidden!important}.promo .promo-rotation .promo-slide:first-child{opacity:1!important;visibility:visible!important;transform:none!important}}
+
+/* Final spacing refinements: center intro vertically and remove bulk inquiry separator. */
+.intro{min-height:clamp(430px,42vw,650px);padding-top:0!important;padding-bottom:0!important;display:flex!important;flex-direction:column;justify-content:center!important;align-items:center!important}
+.gudzie-bulk{border-top:none!important;padding-top:0!important}
+@media(max-width:850px){.intro{min-height:380px;padding-top:0!important;padding-bottom:0!important}}
+@media(max-width:520px){.intro{min-height:340px;padding-top:0!important;padding-bottom:0!important}}
+
+/* Fine-tune matching vertical rhythm for intro and custom-order section. */
+.intro{min-height:clamp(300px,30vw,460px)!important;padding-block:clamp(55px,6vw,90px)!important;box-sizing:border-box}
+.gudzie-bulk{min-height:clamp(300px,30vw,460px);margin-top:clamp(45px,5vw,80px)!important;margin-bottom:clamp(45px,5vw,80px)!important;padding:clamp(55px,6vw,90px) 0!important;box-sizing:border-box;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;text-align:center;gap:0!important}
+.gudzie-bulk>div{display:flex;flex-direction:column;align-items:center}.gudzie-bulk h2{margin:20px 0}.gudzie-bulk p{margin:0 auto!important;max-width:630px}.gudzie-bulk .btn{align-self:center;margin:28px 0 0!important}
+@media(max-width:850px){.intro,.gudzie-bulk{min-height:300px!important;padding-block:55px!important}}
+@media(max-width:520px){.intro,.gudzie-bulk{min-height:260px!important;padding-block:45px!important}.gudzie-bulk .btn{margin-top:24px!important}}
+/* Landing PDF proportions */
+:root{--reference-gutter:4vw}
+.promo{height:3.8vw;min-height:28px}.nav{height:7.6vw;min-height:55px;background:#fff}.menu-panel{top:100%}.language-label{font-size:12px}.hero{min-height:0!important;height:31.5vw;background:#000}.hero>div{display:none!important}
+.intro{min-height:0!important;padding:11.5vw 0 11vw!important;align-items:flex-start!important;text-align:left!important;width:43.5%;margin:auto;gap:14px!important}.intro h2,.gudzie-bulk h2,.gudzie-package-intro h2{font-size:clamp(25px,2.65vw,44px);font-weight:900;line-height:1.08;letter-spacing:-.035em}.intro h2,.intro p{margin:0!important;max-width:none}.intro p,.gudzie-bulk p,.gudzie-package-intro p{font-size:clamp(12px,1vw,16px);line-height:1.5}
+#posebna{padding:0 0 9vw}.section-head{margin-bottom:2.5vw}.product-carousel .product .photo,.gudzie-tile-image{aspect-ratio:1.72!important}.product-carousel .products{gap:1.8vw!important}.product-carousel .product{flex-basis:calc((100% - 5.4vw)/4)}.product h3,.gudzie-tile-info h3{font-size:clamp(12px,1vw,16px);font-weight:600;margin:9px 0 5px}.product .price,.gudzie-tile-info p{font-size:clamp(11px,.85vw,14px)}.product .add,.gudzie-tile-info .small-link{font-size:11px;margin-top:12px;display:inline-block}
+.gudzie-packages .gudzie-package-intro{padding:8vw 0 5vw!important;gap:12px;max-width:70%!important}.gudzie-package-intro h2{margin:12px 0!important}.gudzie-package-grid{max-width:none;gap:1.8vw}.gudzie-tile-info{padding:10px 0 0}.gudzie-bulk{width:40%;min-height:0!important;margin:12vw auto 0!important;padding:0!important;align-items:flex-start!important;text-align:left!important}.gudzie-bulk>div{align-items:flex-start}.gudzie-bulk h2{margin:0 0 18px}.gudzie-bulk .btn{align-self:flex-start;border:0;border-bottom:1px solid;padding:0 0 5px;margin:20px 0 0!important;font-size:11px}.services{border:0;padding:15vw 6% 14vw;gap:3vw;text-align:center}.services article{display:flex!important;flex-direction:column;align-items:center;text-align:center}.services .service-icon{margin:0 0 12px}.services h3{font-size:14px;font-weight:600;margin:0 0 8px}.services p{font-size:12px;margin:0}.footer{margin:0;background:white;border-top:1px solid #eee;padding:6vw 4vw 20px}.footer-grid{grid-template-columns:60% 20% 20%;gap:0}.footer h3{font-weight:600;margin:0 0 12px}.footer a,.footer p{font-size:12px;margin:5px 0}.footline{border:0;margin-top:5vw}
+@media(max-width:850px){.hero{height:45vw}.intro,.gudzie-bulk{width:80%;min-height:0!important}.intro{padding:70px 0!important}.product-carousel .product{flex-basis:calc((100% - 1.8vw)/2)}.gudzie-packages .gudzie-package-intro{padding:70px 0 40px!important;max-width:90%!important}.gudzie-bulk{margin:75px auto 0!important}.services{padding:80px 5%;gap:35px}.footer-grid{grid-template-columns:1fr;gap:25px}}
+@media(max-width:520px){.product-carousel .product{flex-basis:78%}.hero{height:52vw}.intro,.gudzie-bulk{width:90%}.gudzie-package-grid{gap:12px;row-gap:30px}}
+/* Exact measured PDF geometry: 1440 × 4129.05 */
+@media(min-width:851px){
+:root{--reference-gutter:4.125vw}
+.promo{height:4.02778vw!important;min-height:0!important;background:#e6e7e8}
+.nav{height:8.09028vw!important;min-height:0!important;padding:0 4.076vw!important}.nav-left{gap:2.5vw}.nav-left a{font-size:1.04167vw!important}.nav .logo{width:5.56vw!important;max-width:none!important}
+.hero{height:33.6736vw!important;min-height:0!important}
+.wrap{padding:0 4.125vw!important}
+.intro{height:34.73vw!important;min-height:0!important;width:39.5vw!important;margin:0 0 0 26.125vw!important;padding:12.333vw 0 0!important;justify-content:flex-start!important;gap:1.43vw!important}
+.intro h2,.gudzie-package-intro h2,.gudzie-bulk h2{font-family:"Abhaya Libre",Georgia,serif!important;font-size:2.5vw!important;font-weight:800!important;line-height:2.77778vw!important;letter-spacing:0!important}
+.intro p,.gudzie-package-intro p,.gudzie-bulk p{font-size:1.11111vw!important;line-height:1.66667vw!important;color:#555!important}
+#posebna{height:58.85vw!important;padding:0!important;margin:0!important}
+.section-head{height:5.51vw!important;margin:0!important;align-items:flex-start!important;padding-top:.7vw}
+.section-head .eyebrow,.section-head .small-link{font-size:.83333vw!important;letter-spacing:0!important}
+.product-carousel .products{gap:1.83333vw!important}.product-carousel .product{flex-basis:21.5625vw!important}
+.product-carousel .product .photo,.gudzie-tile-image{aspect-ratio:auto!important;height:26.91667vw!important}
+.product h3,.gudzie-tile-info h3{font-size:1.04167vw!important;line-height:1.4vw!important;font-weight:500!important;margin:1.12vw 0 .45vw!important}
+.product .price,.gudzie-tile-info p{font-size:.83333vw!important;line-height:1.25vw!important}
+.product .add,.gudzie-tile-info .small-link{font-size:.76389vw!important;line-height:1.1vw!important;margin:1.15vw 0 0!important;padding:0 0 .2vw!important}
+.gudzie-packages .gudzie-package-intro{height:20.43vw!important;max-width:none!important;padding:0!important;justify-content:flex-start!important;gap:0!important}
+.gudzie-package-intro .eyebrow{font-size:.83333vw!important;line-height:1.3vw!important;letter-spacing:0!important}
+.gudzie-package-intro h2{margin:2.65vw 0 1.4vw!important}
+.gudzie-package-grid{width:91.75vw!important;max-width:none!important;gap:1.83333vw!important}
+.gudzie-tile-info{padding:0!important}
+.gudzie-bulk{width:39.5vw!important;height:36.4vw!important;min-height:0!important;margin:0 0 0 30.25vw!important;padding:13.2vw 0 0!important;justify-content:flex-start!important}
+.gudzie-bulk h2{margin:0 0 1.8vw!important}.gudzie-bulk .btn{font-size:.83333vw!important;margin:2.6vw 0 0!important}
+.services{height:23.1vw!important;padding:0 6vw!important;align-items:start!important;grid-template-columns:repeat(3,1fr)!important;gap:0!important}
+.services .service-icon{margin:0 0 1.1vw!important}.services .service-icon svg{width:3.1vw;height:3.1vw}
+.services h3{font-size:1.04167vw!important;font-weight:500!important;margin:0 0 .6vw!important}.services p{font-size:.83333vw!important}
+.footer{height:24.73vw!important;padding:6.4vw 4.125vw 0!important}.footer-grid{grid-template-columns:56.1vw 18.75vw 1fr!important}.footer h3{font-size:1.45833vw!important;margin:0 0 1.1vw!important}.footer a,.footer p{font-size:.83333vw!important;line-height:1.25vw!important;margin:0 0 .4167vw!important}.footline{margin-top:5vw!important}
+}
+/* Promo typography separator */
+.promo .promo-slide strong{border-right:1px solid #999;padding-right:10px;margin-right:2px;line-height:1.15}
+@media(max-width:520px){.promo .promo-rotation .promo-slide{flex-direction:row;gap:6px}.promo .promo-slide strong{padding-right:6px;margin-right:0}}
+/* Promo separator and navigation hover */
+.promo .promo-slide strong{border-right-width:1.2px}
+.nav .nav-left a{position:relative;color:inherit!important;background:transparent!important;opacity:1!important;text-decoration:none!important}
+.nav .nav-left a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+.nav .nav-left a:hover::after,.nav .nav-left a:focus-visible::after{transform:scaleX(1)}
+.language-label{border:0;background:none;color:inherit;padding:0;cursor:pointer;font:inherit;font-size:12px;white-space:nowrap}.language-label:hover{text-decoration:underline;text-underline-offset:5px}/* PDF-style underlined text links with horizontal arrow */
+.section-head .small-link,.product .add,.gudzie-tile-info .small-link,.gudzie-bulk .btn,.footer .small-link{display:inline-flex!important;align-items:center;gap:6px;width:max-content;max-width:100%;border:0!important;border-bottom:1px solid currentColor!important;border-radius:0!important;background:transparent!important;color:inherit!important;padding:0 0 3px!important;text-decoration:none!important;line-height:1.2!important}
+.section-head .small-link::after,.product .add::after,.gudzie-tile-info .small-link::after,.gudzie-bulk .btn::after,.footer .small-link::after{content:"";display:inline-block;width:12px;height:7px;flex:none;background:currentColor;clip-path:polygon(0 43%,78% 43%,59% 10%,66% 0,100% 50%,66% 100%,59% 90%,78% 57%,0 57%);transition:transform .2s ease}
+.section-head .small-link:hover::after,.product .add:hover::after,.gudzie-tile-info .small-link:hover::after,.gudzie-bulk .btn:hover::after,.footer .small-link:hover::after{transform:translateX(2px)}
+/* Consistent CTA arrows and underline redraw */
+.section-head .small-link,.product .add,.gudzie-tile-info .small-link,.gudzie-bulk .btn,.footer .small-link{position:relative!important;border-bottom:0!important;opacity:1!important}
+.section-head .small-link::after,.product .add::after,.gudzie-tile-info .small-link::after,.gudzie-bulk .btn::after,.footer .small-link::after{position:static!important;inset:auto!important;transform:none;transform-origin:center;width:12px!important;height:7px!important}
+.section-head .small-link:hover::after,.product .add:hover::after,.gudzie-tile-info .small-link:hover::after,.gudzie-bulk .btn:hover::after,.footer .small-link:hover::after{transform:translateX(2px)!important}
+.section-head .small-link::before,.product .add::before,.gudzie-tile-info .small-link::before,.gudzie-bulk .btn::before,.footer .small-link::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(1);transform-origin:left;pointer-events:none}
+.section-head .small-link:hover::before,.product .add:hover::before,.gudzie-tile-info .small-link:hover::before,.gudzie-bulk .btn:hover::before,.footer .small-link:hover::before,.section-head .small-link:focus-visible::before,.product .add:focus-visible::before,.gudzie-tile-info .small-link:focus-visible::before,.gudzie-bulk .btn:focus-visible::before,.footer .small-link:focus-visible::before{animation:gudzie-underline-redraw .4s ease-out both}
+@keyframes gudzie-underline-redraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+#posebna .section-head .small-link{align-self:flex-start;margin:0!important;flex:none}
+@media(prefers-reduced-motion:reduce){.section-head .small-link:hover::before,.product .add:hover::before,.gudzie-tile-info .small-link:hover::before,.gudzie-bulk .btn:hover::before,.footer .small-link:hover::before{animation:none}}
+/* PDF benefits artwork */.services,.services article,.services .service-icon,.services .service-copy{background:#fff!important;box-shadow:none!important}.services .service-icon svg{height:39px!important;width:auto!important;max-width:none!important;fill:#222!important;stroke:none!important}.services .service-icon svg path{fill:#222!important;stroke:none!important}@media(min-width:851px){.services .service-icon svg{height:2.708333vw!important}}/* PDF footer layout */
+.footer,.footer-grid,.footline{background:#fff!important;box-shadow:none!important}.footer{border-top:1px solid #e8e8e8!important;margin:0!important}.footer-grid{display:grid!important;align-items:start!important}.footer-grid>div{min-width:0}.footer-grid>div:not(.footer-brand){display:flex;flex-direction:column;align-items:flex-start}.footer-brand img{display:block;width:105px;height:auto}.footer h3{color:#222!important;font-weight:600!important}.footer p{color:#555!important}.footline{display:flex!important;justify-content:space-between;align-items:center;border:0!important;padding:0!important}.footer-social{display:flex;align-items:center;gap:12px}.footer-social a{display:flex!important;margin:0!important}.footer-social svg{width:13px;height:13px}
+@media(min-width:851px){.footer{height:auto!important;min-height:22.3vw!important;padding:6.4vw 4.125vw 1.2vw!important}.footer-grid{grid-template-columns:56.1vw 18.75vw 1fr!important;gap:0!important}.footer-brand img{width:7.3vw!important;max-width:none!important}.footer h3{font-size:1.45833vw!important;line-height:1.2!important;margin:0 0 1.05vw!important}.footer-grid a,.footer-grid p{font-size:.83333vw!important;line-height:1.35!important;margin:0 0 .45vw!important}.footer-grid p{max-width:17.2vw}.footer-grid .small-link{margin-top:1.1vw!important}.footline{margin:4.2vw 0 0!important;font-size:.7vw!important}.footer-social svg{width:.9vw;height:.9vw}}
+/* Footer contact spacing and reference line break */.footer-grid>div:not(.footer-brand) h3{margin-bottom:20.736px!important}.footer-grid>div:last-child p{max-width:none!important}@media(min-width:851px){.footer-grid>div:not(.footer-brand) h3{margin-bottom:1.8144vw!important}.footer-grid>div:last-child p{white-space:nowrap}}@media(max-width:850px){.footer-grid>div:last-child p br{display:none}.footer-grid>div:last-child p br::after{content:" "}}.footer-social,.footer-social a,.footer-social svg{color:#000!important;opacity:1!important}
+/* Equal first text baseline in both footer columns */
+.footer .footer-grid>div:not(.footer-brand)>h3{margin-top:0!important;margin-bottom:20.736px!important;line-height:1.2!important}
+.footer .footer-grid>div:not(.footer-brand)>h3+a,.footer .footer-grid>div:not(.footer-brand)>h3+p{margin-top:0!important;padding-top:0!important;line-height:1.35!important}
+@media(min-width:851px){.footer .footer-grid>div:not(.footer-brand)>h3{margin-bottom:1.8144vw!important}.footer .footer-grid>div:not(.footer-brand)>h3+a,.footer .footer-grid>div:not(.footer-brand)>h3+p{font-size:.83333vw!important}}
+/* Increase whitespace after custom cards without moving their content */
+@media(min-width:851px){.gudzie-bulk{height:44.4vw!important}}
+@media(max-width:850px){.gudzie-packages+.services{padding-top:120px!important}}
+/* Increase the other lower-section gaps by 50 percent */
+@media(min-width:851px){.gudzie-bulk{padding-top:19.8vw!important;height:51vw!important}}
+@media(max-width:850px){.gudzie-bulk{margin-top:112.5px!important}}
+.services h3{font-weight:535!important}
+@media(max-width:850px){.footer{padding-bottom:40px!important}}
+/* Match package label to offer label */
+.gudzie-package-intro .eyebrow{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif!important;font-weight:400!important;font-size:12px!important;letter-spacing:0!important;line-height:1.45!important}
+@media(min-width:851px){.gudzie-package-intro h2{white-space:nowrap!important}}
+.services .service-icon svg,.services .service-icon svg path,.services .service-icon svg rect{fill:#000!important;stroke:none!important}
+/* Balance wide delivery icon with the other two, retaining its original aspect ratio */
+.services article:first-child .service-icon{display:flex!important;align-items:center!important;justify-content:center!important;align-self:center!important;width:100%!important;height:39px!important}
+.services article:first-child .service-icon svg{display:block!important;flex:none!important;width:68.77px!important;height:auto!important;margin:0 auto!important}
+@media(min-width:851px){.services article:first-child .service-icon{height:2.708333vw!important}.services article:first-child .service-icon svg{width:4.775695vw!important;height:auto!important}}
+/* Shared centered icon row for all three benefits */
+.services article{align-items:center!important;text-align:center!important;justify-content:flex-start!important}
+.services article .service-icon{display:flex!important;align-items:center!important;justify-content:center!important;align-self:center!important;width:100%!important;height:39px!important;flex-shrink:0!important}
+.services article .service-icon svg{display:block!important;flex:none!important;margin:0 auto!important}
+.services article .service-copy{width:100%!important;text-align:center!important}
+@media(min-width:851px){.services article .service-icon{height:2.708333vw!important}}
+.services article:last-child .service-icon svg{height:42.9px!important;width:auto!important}
+@media(min-width:851px){.services article:last-child .service-icon svg{height:2.979166vw!important}}
+/* Reversible benefits size test +10% */
+.services article .service-copy{zoom:1.1}
+.services article .service-icon svg{transform:scale(1.1);transform-origin:center}
+/* Move outer benefits 20% of their column width outward */
+@media(min-width:851px){.services article:first-child{transform:translateX(-2.5%)}.services article:last-child{transform:translateX(2.5%)}}
+/* Footer logo bottom aligned to heading baseline */
+@media(min-width:851px){.footer .footer-brand{position:relative}.footer .footer-brand>a{display:block!important;position:relative!important;height:1.55vw!important;margin:0!important}.footer .footer-brand img{position:absolute!important;left:0;bottom:0}}
+@media(min-width:851px){.footer .footer-grid .footer-brand>a{display:flex!important;align-items:flex-end!important;height:1.55vw!important;padding:0!important;line-height:0!important}.footer .footer-grid .footer-brand>a>img{position:static!important;display:block!important;flex:none!important;margin:0!important;transform:none!important;align-self:flex-end!important}}
+/* Fixed center divider travels and fades with each rotating message */
+.promo .promo-rotation .promo-slide{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:0!important;align-items:center;text-align:left}
+.promo .promo-slide strong{border-right:0!important;margin:0!important;padding:0 10px 0 0!important;text-align:right;justify-self:stretch}
+.promo .promo-slide .promo-detail{font-size:110%;padding-left:10px;text-align:left;justify-self:start}
+.promo .promo-slide::after{content:"";position:absolute;left:50%;top:50%;height:1.15em;width:1.2px;background:#000;transform:translate(-50%,-50%);pointer-events:none}
+/* Align the logo letter baseline, not its lowest outline */
+@media(min-width:851px){.footer .footer-grid .footer-brand>a>img{transform:translateY(-.25vw)!important}}
+/* About page */ .nav .nav-left a[aria-current="page"]{font-weight:600!important}.nav .nav-left a[aria-current="page"]::after{transform:scaleX(1)}.about-main{border-top:1px solid #e9e9e9;border-bottom:1px solid #e9e9e9;background:#fff}.about-copy{width:36.6vw;margin:0 auto;padding:7.8vw 0 15.5vw}.about-copy h1{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:1.55vw;line-height:1.25;font-weight:600;letter-spacing:normal;margin:0 0 3.5vw;color:#222}.about-copy p{font-size:1.11111vw;line-height:1.5;color:#777;text-align:justify;margin:0 0 3.5vw}.about-copy .small-link{font-size:.83333vw;display:inline-block}@media(max-width:850px){.about-copy{width:min(86%,540px);padding:70px 0 100px}.about-copy h1{font-size:22px;margin-bottom:32px}.about-copy p{font-size:16px;margin-bottom:32px;text-align:left}.about-copy .small-link{font-size:12px}}</style><link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@800&display=swap" rel="stylesheet"></head><body><div class="promo" aria-label="Prednosti GUDZIE"><div class="promo-rotation"><span class="promo-slide is-active"><strong>Praznični paketi</strong><span class="promo-detail">Izberite 5 ali 10 voščilnic</span></span><span class="promo-slide"><strong>Izdelano v Sloveniji</strong><span class="promo-detail">Voščilnice z osebno noto</span></span><span class="promo-slide"><strong>Brezplačna dostava</strong><span class="promo-detail">Za naročila nad 30 €</span></span></div></div><header class="nav"><button class="iconbtn mobile-toggle" onclick="document.querySelector('.drawer').classList.add('open')" aria-label="Odpri meni">☰</button><div class="nav-left"><a class="shop-link" href="index.html#posebna">Shop</a><a href="o-nas.html" aria-current="page">O nas</a><a href="#footer">Kontakt</a></div><a class="logo" href="index.html" aria-label="Gudzie – na vrh strani"><img src="assets/gudzie-logo.svg" alt="Gudzie"></a><div class="nav-right"><button type="button" class="language-label" id="language-toggle">SL</button><button class="iconbtn cart" onclick="toast('Košarica je v tej različici demonstracijska')" aria-label="Košarica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l.7 12H4.8l.7-12Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></button></div></header><div class="drawer"><button class="close" onclick="document.querySelector('.drawer').classList.remove('open')">×</button><a href="index.html#posebna">SHOP</a><a href="index.html#posebna">NOVOSTI</a><a href="index.html#posebna">KATEGORIJE</a><a href="o-nas.html">O NAS</a><a href="#footer">KONTAKT</a></div><main id="top" class="about-main"><section class="about-copy"><h1>Gudzie je slovenska oblikovalska znamka, ki združuje ljubezen do oblikovanja, estetike in majhnih pozornosti. Z našimi izdelki želimo polepšati posebne trenutke in ohranjati kulturo osebnega obdarovanja.</h1><p>Navdih najdemo v vsakdanjih trenutkih, drobnih detajlih in preprostih gestah, ki imajo poseben pomen. Verjamemo, da se lepota skriva v ravnovesju med barvami, tipografijo, ilustracijo in kompozicijo. Vsak naš izdelek je rezultat ustvarjalnega procesa, v katerem se prepletata sodobna estetika in individualni oblikovalski izraz. Naše poslanstvo je približati kakovostno in izvirno oblikovanje širšemu krogu ljudi. Želimo ustvarjati izdelke, ki niso zgolj odraz trenutnih trendov, temveč imajo brezčasen značaj in svoje mesto v vsakdanjem življenju.</p><a class="small-link" href="mailto:gudzie.store@gmail.com">KONTAKTIRAJTE NAS</a></section></main><footer class="footer" id="footer"><div class="footer-grid"><div class="footer-brand"><a href="index.html" aria-label="Gudzie – na vrh strani"><img src="assets/gudzie-logo.svg" alt="Gudzie"></a></div><div><h3>Informacije</h3><a href="o-nas.html">O nas</a><a href="#footer">Kontakt</a><a href="#footer">Pogosta vprašanja</a><a href="#footer">Vračila in reklamacije</a><a href="#footer">Zasebnost</a></div><div><h3>Kontakt</h3><p>V primeru, da imate za nas kakšno vprašanje<br>nas kontaktirajte preko spodnjega obrazca.</p><a class="small-link" href="mailto:gudzie.store@gmail.com">KONTAKTIRAJTE NAS</a></div></div><div class="footline"><span>© Gudzie</span><span class="footer-social"><a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 21v-8h3l.5-3H14V8c0-1 .4-2 2-2h2V3h-3c-3 0-5 2-5 5v2H7v3h3v8z"/></svg></a><a href="https://www.instagram.com/gudzie.store/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a></span></div></footer><div class="search-modal" id="search-modal"><button class="exit" onclick="document.getElementById('search-modal').classList.remove('open')" aria-label="Zapri">×</button><span class="eyebrow">ISKANJE</span><input class="searchbox" id="searchbox" placeholder="Poiščite izdelke..." oninput="filterSearch(this.value)"><div class="result" id="search-results"></div></div><div class="notice" id="notice"></div><script src="assets/gudzie-product-images.js"></script><script src="assets/gudzie-extra-images.js"></script><script src="assets/gudzie-final-images.js"></script><script src="assets/gudzie-art16-image.js"></script><script>
+const sale=[["Ribbons All the Way","3,50 €","ART-30"],["Little Christmas Tree","3,50 €","ART-29"],["Christmas Spirit","3,50 €","ART-28"],["Green Christmas","3,50 €","ART-27"],["Red Stripe Christmas","3,50 €","ART-26"],["Holiday Ribbons","3,50 €","ART-25"],["Red Christmas","3,50 €","ART-24"],["Holiday Cheer","3,50 €","ART-23"],["Shiny Star","3,50 €","ART-22"],["Sparkle Christmas Tree","3,50 €","ART-21"],["Holiday Season","3,50 €","ART-20"],["Funky Christmas","3,50 €","ART-19"],["Simple Christmas","3,50 €","ART-18"],["Simple Tree","3,50 €","ART-17"],["Winter Wonderland","3,50 €","ART-16"],["Snowman","3,50 €","ART-15"],["Pinky Christmas","3,50 €","ART-14"],["Sparkle","3,50 €","ART-13"],["Ho Ho Ho","3,50 €","ART-12"],["Jolly Season","3,50 €","ART-11"],["Feliz Navidad","3,50 €","ART-10"],["Mr. Nut","3,50 €","ART-09"],["Jingle Bells","3,50 €","ART-08"],["Christmas Joy","3,50 €","ART-07"],["Christmas Carol","3,50 €","ART-06"],["Christmas Day","3,50 €","ART-05"],["The Nutcracker","3,50 €","ART-04"],["Christmas Star","3,50 €","ART-03"],["Christmas Ball","3,50 €","ART-02"],["Christmas Tree","3,50 €","ART-01"]];const fresh=[];function renderProducts(id,arr){document.getElementById(id).innerHTML=arr.map(([n,p,sku])=>`<article class="product"><div class="photo" role="img" aria-label="Voščilnica ${n}" style="${window.GUDZIE_IMAGES?.[sku] ? `background-image:url(${window.GUDZIE_IMAGES[sku]});background-size:cover;background-position:center` : ``}" title="Sprednja stran voščilnice ${n}"></div><h3>${n}</h3><div class="price">${p}</div><button class="add" onclick="addCart()">DODAJ V KOŠARICO</button></article>`).join('')}if(document.getElementById('sale-products'))renderProducts('sale-products',sale);initProductCarousel();function initProductCarousel(){const track=document.getElementById('sale-products');const wrapper=document.querySelector('.product-carousel');if(!track||!wrapper)return;const original=Array.from(track.children);if(!original.length)return;const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');if(reduced.matches)return;original.forEach(item=>{const clone=item.cloneNode(true);clone.setAttribute('aria-hidden','true');clone.querySelectorAll('button').forEach(btn=>{btn.tabIndex=-1;btn.setAttribute('aria-hidden','true')});track.appendChild(clone)});let paused=false;let last=0;let position=0;const speed=30;const loopWidth=()=>{const first=track.children[0],duplicate=track.children[original.length];return first&&duplicate?duplicate.offsetLeft-first.offsetLeft:0};const tick=now=>{if(last&&!paused&&!document.hidden){const delta=Math.min(now-last,80);const width=loopWidth();if(width>0){position=(position+speed*delta/1000)%width;track.style.transform='translate3d('+(-position)+'px,0,0)'}}last=now;requestAnimationFrame(tick)};wrapper.addEventListener('touchstart',()=>paused=true,{passive:true});wrapper.addEventListener('touchend',()=>paused=false,{passive:true});requestAnimationFrame(tick)}
+let count=0;function addCart(){count++;toast('Dodano v demonstracijsko košarico')}let timeout;function toast(msg){const el=document.getElementById('notice');el.textContent=typeof gudzieTranslate==="function"?gudzieTranslate(msg):msg;el.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>el.classList.remove('show'),2600)}function searchOpen(){document.getElementById('search-modal').classList.add('open');document.getElementById('searchbox').focus();filterSearch('')}function filterSearch(q){const all=[...sale,...fresh];document.getElementById('search-results').innerHTML=all.filter((x,i)=>all.findIndex(y=>y[0]===x[0])===i).filter(x=>x[0].toLowerCase().includes(q.toLowerCase())).slice(0,8).map(x=>`<a href='#posebna' onclick="document.getElementById('search-modal').classList.remove('open')">${x[0]} — ${x[1]}</a>`).join('')||(typeof gudzieTranslate==='function'?gudzieTranslate('Ni rezultatov'):'Ni rezultatov');if(typeof applyGudzieLanguage==='function')applyGudzieLanguage(document.getElementById('search-results'))}document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('search-modal').classList.remove('open')})
+
+// Promo rotation runs in CSS independently of the product carousel.
+document.querySelectorAll("[data-card-sku]").forEach(el=>{const src=window.GUDZIE_IMAGES?.[el.dataset.cardSku];if(src){el.style.backgroundImage=`url("${src}")`;}});
+
+// Progressive reveal; disabled automatically when reduced motion is requested.
+const revealTargets=document.querySelectorAll('.intro,.section-head,.product,.editorial .copy,.category,.services article,.journal article,.footer-grid');
+revealTargets.forEach(el=>el.classList.add('reveal'));
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.09,rootMargin:'0px 0px -30px 0px'});revealTargets.forEach(el=>observer.observe(el))}else{revealTargets.forEach(el=>el.classList.add('visible'))}
+</script><script>
+const gudzieDictionary=new Map([["Praznični paketi","Holiday bundles"],["Izberite 5 ali 10 voščilnic","Choose 5 or 10 greeting cards"],["Izdelano v Sloveniji","Made in Slovenia"],["Voščilnice z osebno noto","Greeting cards with a personal touch"],["Brezplačna dostava","Free shipping"],["Za naročila nad 30 €","On orders over €30"],["O nas","About us"],["Kontakt","Contact"],["NOVOSTI","NEW ARRIVALS"],["KATEGORIJE","CATEGORIES"],["O NAS","ABOUT US"],["KONTAKT","CONTACT"],["Posebni detajli","Special details"],["za poseben božič","for a special Christmas"],["PREDNAROČITE","PRE-ORDER"],["Majhna pozornost,","A little gesture,"],["veliko veselja.","a lot of joy."],["V svetu digitalnih sporočil ima ročno napisana voščilnica poseben čar. Izberite svoj najljubši praznični motiv in razveselite tiste, ki vam največ pomenijo.","In a world of digital messages, a handwritten greeting card has a special charm. Choose your favourite festive design and bring joy to those who matter most."],["NAŠA PONUDBA","OUR COLLECTION"],["POGLEJTE VEČ","VIEW MORE"],["BOŽIČNI PAKETI","CHRISTMAS BUNDLES"],["Več voščilnic,","More cards,"],["več veselja.","more joy."],["Izbirajte med našimi paketi ali pa si sestavite paket po svojih željah.","Choose from our bundles or create your own selection."],["Majhne pozornosti, ki ostanejo v spominu.","Little gestures that create lasting memories."],["Nostalgični praznični motivi.","Nostalgic festive designs."],["Sodobni praznični motivi.","Contemporary festive designs."],["PAKET 5","SET OF 5"],["PAKET 10","SET OF 10"],["Izbor petih voščilnic po vaši izbiri","Five greeting cards of your choice"],["Izbor desetih voščilnic po vaši izbiri","Ten greeting cards of your choice"],["Voščilnice po vaši meri.","Greeting cards made for you."],["Za večje količine in personalizirane voščilnice vam lahko pripravimo individualno ponudbo. Za možnosti personalizacije nas kontaktirajte.","For larger orders and personalised greeting cards, we can prepare a custom quote. Contact us to discuss personalisation options."],["POŠLJITE POVPRAŠEVANJE","SEND AN ENQUIRY"],["Brezplačna dostava nad 30 €","Free shipping on orders over €30"],["Za naročila nad 30 € je dostava brezplačna.","Enjoy free shipping on orders over €30."],["Praznične voščilnice, oblikovane in ustvarjene v Sloveniji.","Festive greeting cards designed and made in Slovenia."],["Sestavite si paket voščilnic po svoji izbiri.","Create your own selection of greeting cards."],["Informacije","Information"],["Pogosta vprašanja","Frequently asked questions"],["Vračila in reklamacije","Returns and complaints"],["Zasebnost","Privacy"],["V primeru, da imate za nas kakšno vprašanje","If you have any questions,"],["nas kontaktirajte preko spodnjega obrazca.","please contact us using the form below."],["KONTAKTIRAJTE NAS","CONTACT US"],["ISKANJE","SEARCH"],["DODAJ V KOŠARICO","ADD TO CART"],["3,50 €","€3.50"],["Ni rezultatov","No results"],["Košarica je v tej različici demonstracijska","The cart is a demo in this version"],["Dodano v demonstracijsko košarico","Added to the demo cart"],["Poiščite izdelke...","Search products..."],["Odpri meni","Open menu"],["Zapri","Close"],["Košarica","Cart"],["Prednosti GUDZIE","GUDZIE benefits"],["Gudzie – na vrh strani","Gudzie – back to top"]]);
+gudzieDictionary.set("Gudzie je slovenska oblikovalska znamka, ki združuje ljubezen do oblikovanja, estetike in majhnih pozornosti. Z našimi izdelki želimo polepšati posebne trenutke in ohranjati kulturo osebnega obdarovanja.","Gudzie is a Slovenian design brand that brings together a love of design, aesthetics and little gestures. Through our products, we aim to brighten special moments and preserve the culture of personal gifting.");gudzieDictionary.set("Navdih najdemo v vsakdanjih trenutkih, drobnih detajlih in preprostih gestah, ki imajo poseben pomen. Verjamemo, da se lepota skriva v ravnovesju med barvami, tipografijo, ilustracijo in kompozicijo. Vsak naš izdelek je rezultat ustvarjalnega procesa, v katerem se prepletata sodobna estetika in individualni oblikovalski izraz. Naše poslanstvo je približati kakovostno in izvirno oblikovanje širšemu krogu ljudi. Želimo ustvarjati izdelke, ki niso zgolj odraz trenutnih trendov, temveč imajo brezčasen značaj in svoje mesto v vsakdanjem življenju.","We find inspiration in everyday moments, small details and simple gestures that carry special meaning. We believe beauty lies in the balance between colour, typography, illustration and composition. Each product is the result of a creative process that combines contemporary aesthetics with individual design expression. Our mission is to make quality, original design accessible to more people. We want to create products that go beyond current trends, with a timeless character and a place in everyday life.");const gudzieReverse=new Map([...gudzieDictionary].map(([a,b])=>[b,a]));
+let gudzieLanguage='sl';try{if(localStorage.getItem('gudzie-language')==='en')gudzieLanguage='en'}catch(e){}
+function gudzieTranslate(value){const map=gudzieLanguage==='en'?gudzieDictionary:gudzieReverse;return map.get(value)||value}
+function applyGudzieLanguage(root=document.body){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;
+ while(node=walker.nextNode()){if(node.parentElement.closest('script,style,#language-toggle'))continue;const raw=node.nodeValue,trim=raw.trim();let translated=gudzieTranslate(trim);if(translated===trim&&trim.includes(' — ')){translated=trim.replace(gudzieLanguage==='en'?'3,50 €':'€3.50',gudzieLanguage==='en'?'€3.50':'3,50 €')}if(translated!==trim)node.nodeValue=raw.replace(trim,translated)}
+ root.querySelectorAll('[aria-label],[title],[placeholder]').forEach(el=>{for(const attr of ['aria-label','title','placeholder']){const val=el.getAttribute(attr);if(!val)continue;let out=gudzieTranslate(val);if(gudzieLanguage==='en')out=out.replace(/^Sprednja stran voščilnice /,'Front of greeting card ').replace(/^Voščilnica /,'Greeting card ');else out=out.replace(/^Front of greeting card /,'Sprednja stran voščilnice ').replace(/^Greeting card /,'Voščilnica ');if(out!==val)el.setAttribute(attr,out)}});
+ document.documentElement.lang=gudzieLanguage;
+ const toggle=document.getElementById('language-toggle');toggle.textContent=gudzieLanguage==='en'?'EN':'SL';toggle.setAttribute('aria-label',gudzieLanguage==='en'?'Switch to Slovenian':'Preklopi na angleščino');
+}
+document.getElementById('language-toggle').addEventListener('click',()=>{gudzieLanguage=gudzieLanguage==='en'?'sl':'en';try{localStorage.setItem('gudzie-language',gudzieLanguage)}catch(e){}applyGudzieLanguage()});applyGudzieLanguage();
+</script></body></html>
