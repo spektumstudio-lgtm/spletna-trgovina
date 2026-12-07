@@ -1,0 +1,33 @@
+(() => {
+  const priceBySize = { 4: 1200, 6: 1700 };
+  const packs = {
+    'PACK-01': {
+      name: 'Merry & Bright',
+      style: 'funky',
+      colors: ['pink', 'red', 'blue', 'white', 'orange', 'gold'],
+      contents: [
+        { sku: 'ART-15', name: 'Snowman', quantity: 2 },
+        { sku: 'ART-12', name: 'Ho Ho Ho', quantity: 2 }
+      ],
+      gallery: ['03', '01', '02'].map(number => 'assets/gudzie-pack-01-' + number + '.webp')
+    }
+  };
+
+  function size(pack) {
+    return pack.contents.reduce((sum, card) => sum + card.quantity, 0);
+  }
+
+  window.GUDZIE_PACKS = {
+    get: sku => Object.prototype.hasOwnProperty.call(packs, sku) ? packs[sku] : null,
+    list: Object.entries(packs).map(([sku, pack]) => [
+      pack.name, (priceBySize[size(pack)] / 100).toFixed(2).replace('.', ',') + ' €', sku
+    ]),
+    size,
+    photo(sku) {
+      return this.get(sku)?.gallery[0] || window.GUDZIE_IMAGES?.[sku] || '';
+    },
+    cents: price => Math.round(Number.parseFloat(price.replace(',', '.')) * 100),
+    money: cents => (cents / 100).toFixed(2).replace('.', ',') + ' eur',
+    shipping: subtotal => subtotal > 0 && subtotal <= 3000 ? 250 : 0
+  };
+})();
