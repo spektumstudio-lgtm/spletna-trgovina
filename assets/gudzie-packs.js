@@ -20,6 +20,16 @@
         { sku: 'ART-14', name: 'Pinky Christmas', quantity: 2 }
       ],
       gallery: ['01', '02', '03'].map(number => 'assets/gudzie-pack-02-' + number + '.webp')
+    },
+    'PACK-03': {
+      name: 'Merry in Type',
+      style: 'modern',
+      colors: ['white', 'green', 'red', 'gold'],
+      contents: [
+        { sku: 'ART-18', name: 'Simple Christmas', quantity: 2 },
+        { sku: 'ART-17', name: 'Simple Tree', quantity: 2 }
+      ],
+      gallery: ['01', '02', '03'].map(number => 'assets/gudzie-pack-03-' + number + '.webp')
     }
   };
 
