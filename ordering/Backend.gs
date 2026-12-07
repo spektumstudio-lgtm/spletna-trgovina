@@ -10,7 +10,9 @@ const HEADERS = [
 const COL = { number: 1, date: 2, status: 3, owner: 22, customer: 23, attempted: 24,
   error: 25, fingerprint: 26, request: 27, snapshot: 28, contact: 29 };
 const STATUS = ['Novo', 'V pripravi', 'Odposlano', 'Zaključeno', 'Preklicano'];
-const UNIT_PRICE = 350;
+const CARD_PRICE = 350;
+const PACK_PRICES = { 4: 1200, 6: 1700 };
+const PACK_SIZES = { 'PACK-01': 4 };
 const SHIPPING = 250;
 const UUID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
 
@@ -190,7 +192,9 @@ function validateOrder_(payload) {
     if (!item || typeof item.sku !== 'string' || !Object.prototype.hasOwnProperty.call(CATALOG, item.sku) ||
         seen.has(item.sku) || !Number.isSafeInteger(item.qty) || item.qty < 1 || item.qty > 999) fail_('items');
     seen.add(item.sku);
-    return { sku: item.sku, name: CATALOG[item.sku], qty: item.qty, unit: UNIT_PRICE, total: item.qty * UNIT_PRICE };
+    const unit = item.sku.startsWith('PACK-') ? PACK_PRICES[PACK_SIZES[item.sku]] : CARD_PRICE;
+    if (!unit) fail_('items');
+    return { sku: item.sku, name: CATALOG[item.sku], qty: item.qty, unit, total: item.qty * unit };
   }).sort((a, b) => a.sku.localeCompare(b.sku));
   const subtotal = lines.reduce((sum, item) => sum + item.total, 0);
   const shipping = subtotal > 3000 ? 0 : SHIPPING;

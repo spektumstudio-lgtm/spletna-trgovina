@@ -129,7 +129,7 @@
       return;
     }
 
-    const items = sale.filter(([, , sku]) => Number(cartData[sku]) > 0)
+    const items = cartCatalog.filter(([, , sku]) => Number(cartData[sku]) > 0)
       .map(([, , sku]) => ({ sku, qty: Number(cartData[sku]) }));
     if (!items.length || items.some(item => !Number.isSafeInteger(item.qty) || item.qty > 999)) {
       status('items');
