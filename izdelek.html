@@ -518,6 +518,7 @@ if(pack){
  names.textContent=pack.contents.map(card=>card.name+' ('+card.sku+') × '+card.quantity).join(' · ');
  composition.after(names);
  details.lastElementChild.textContent='Voščilnice brez kuvert';
+ if(id==='PACK-01'){const origin=details.children[2];details.prepend(origin);names.textContent='Snowman & HO HO HO';origin.after(names);composition.textContent='Paket 4 voščilnic (2 × 2)';details.lastElementChild.remove();}
  for(const [sl,en] of [[composition.textContent,count+' greeting cards ('+pack.contents.length+' designs × 2)'],['Voščilnice brez kuvert','Cards without envelopes'],[price,'€'+price.replace(' €','').replace(',','.')]]){
   gudzieDictionary.set(sl,en);gudzieReverse.set(en,sl);
  }
