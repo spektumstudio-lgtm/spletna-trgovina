@@ -30,6 +30,16 @@
         { sku: 'ART-17', name: 'Simple Tree', quantity: 2 }
       ],
       gallery: ['01', '02', '03'].map(number => 'assets/gudzie-pack-03-' + number + '.webp')
+    },
+    'PACK-04': {
+      name: 'Candy & Cheer',
+      style: 'funky',
+      colors: ['cream', 'pink', 'purple', 'green', 'orange', 'yellow', 'red', 'white', 'gold'],
+      contents: [
+        { sku: 'ART-19', name: 'Funky Christmas', quantity: 2 },
+        { sku: 'ART-11', name: 'Jolly Season', quantity: 2 }
+      ],
+      gallery: ['01', '02', '03'].map(number => 'assets/gudzie-pack-04-' + number + '.webp')
     }
   };
 
