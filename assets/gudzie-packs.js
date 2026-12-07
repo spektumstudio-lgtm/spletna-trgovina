@@ -10,6 +10,16 @@
         { sku: 'ART-12', name: 'Ho Ho Ho', quantity: 2 }
       ],
       gallery: ['03', '01', '02'].map(number => 'assets/gudzie-pack-01-' + number + '.webp')
+    },
+    'PACK-02': {
+      name: 'Pinkmas',
+      style: 'funky',
+      colors: ['pink', 'red', 'white', 'green'],
+      contents: [
+        { sku: 'ART-13', name: 'Sparkle', quantity: 2 },
+        { sku: 'ART-14', name: 'Pinky Christmas', quantity: 2 }
+      ],
+      gallery: ['01', '02', '03'].map(number => 'assets/gudzie-pack-02-' + number + '.webp')
     }
   };
 
