@@ -12,7 +12,7 @@ const COL = { number: 1, date: 2, status: 3, owner: 22, customer: 23, attempted:
 const STATUS = ['Novo', 'V pripravi', 'Odposlano', 'Zaključeno', 'Preklicano'];
 const CARD_PRICE = 350;
 const PACK_PRICES = { 4: 1200, 6: 1700 };
-const PACK_SIZES = { 'PACK-01': 4, 'PACK-02': 4 };
+const PACK_SIZES = { 'PACK-01': 4, 'PACK-02': 4, 'PACK-03': 4 };
 const SHIPPING = 250;
 const UUID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
 
