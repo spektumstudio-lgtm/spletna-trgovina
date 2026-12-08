@@ -1,0 +1,29 @@
+/* GUDZIE responsive refinement — desktop unchanged */
+@media(max-width:850px){
+.nav{height:68px!important;padding:0 5%!important;display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:center!important;gap:8px!important}
+.nav-left{display:none!important}.nav .mobile-toggle{display:flex!important;align-items:center;justify-content:center;justify-self:start;width:44px;height:44px}
+.nav .logo{position:static!important;transform:none!important;width:100px!important;justify-self:center;margin:0!important}
+.nav-right{display:flex!important;justify-self:end;align-items:center;gap:4px!important}.nav-right button{min-width:40px;min-height:44px}
+.drawer{max-width:100%;overflow-y:auto;overscroll-behavior:contain}.drawer a{min-height:44px;display:flex;align-items:center}.drawer .close{min-width:44px;min-height:44px}
+.promo .promo-slide strong,.promo .promo-slide .promo-detail{font-size:11px!important;line-height:1.3!important;white-space:normal!important}
+.footer-grid{grid-template-columns:1fr!important;gap:28px!important}.footer-grid>div{min-width:0}.footer-grid a,.footer-grid p{overflow-wrap:anywhere}.footer-grid a:not(.small-link){line-height:1.7}.footer-brand a{width:120px!important}
+.shop-list #shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.shop-card{min-width:0}.shop-card h3{overflow-wrap:anywhere}.shop-tabs button{min-width:0;white-space:normal}
+#shop-filter{max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
+.detail-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}.detail-grid #detail-photo{grid-row:1;width:100%!important;height:auto!important;max-height:65svh;object-fit:contain}.detail-grid .detail-thumbs{grid-row:2;display:flex!important;flex-direction:row!important;gap:8px!important;overflow-x:auto;min-width:0}.detail-thumbs img{width:64px!important;height:76px!important;object-fit:contain;flex:none}.detail-copy{grid-column:1!important;min-width:0}.detail-actions{min-height:48px}.detail-actions #add-item{min-width:0;white-space:normal}.qty button{min-width:40px;min-height:40px}
+#added-dialog{box-sizing:border-box!important;width:min(360px,calc(100% - 32px))!important;max-width:calc(100% - 32px)!important}
+.cart-layout,.checkout-main form#checkout-form{grid-template-columns:minmax(0,1fr)!important}.cart-row,.cart-info,.checkout-left,.checkout-right{min-width:0}.cart-info h3{overflow-wrap:anywhere}.cart-bottom{flex-wrap:wrap;gap:8px}.cart-bottom input{font-size:16px!important}
+.checkout-left input:not([type=checkbox]),.checkout-left textarea,.contact-copy input,.contact-copy textarea,#discount-code{font-size:16px!important;max-width:100%;box-sizing:border-box}.checkout-left .terms{line-height:1.5!important}.checkout-left .terms input[type=checkbox]{width:18px!important;height:18px!important;flex-shrink:0}
+.legal-copy{overflow-wrap:anywhere}.contact-social a{overflow-wrap:anywhere}
+#gudzie-cookie{box-sizing:border-box!important;max-width:calc(100% - 24px);max-height:calc(100dvh - 24px);overflow:auto}
+}
+@media(max-width:520px){
+.nav{height:64px!important}.nav .logo{width:90px!important}.nav-right{gap:0!important}
+.hero{min-height:360px!important;height:clamp(360px,105vw,480px)!important}.hero h1{font-size:clamp(32px,8.5vw,44px)!important;line-height:1.12!important}.hero>div:first-child{max-width:90%}
+.intro{padding:60px 0!important}.intro p,.gudzie-package-intro p,.gudzie-bulk p{font-size:15px!important;line-height:1.55!important}
+#posebna{padding-top:24px!important;padding-bottom:65px!important}.section-head{gap:12px}.product-carousel :is(.product,.gudzie-package-tile){flex-basis:72%!important}
+.gudzie-packages .gudzie-package-intro{padding:55px 0 30px!important}.gudzie-bulk{margin-top:65px!important}
+.gudzie-packages+.services,.services{height:auto!important;grid-template-columns:1fr!important;padding:70px 6%!important;gap:36px!important}.services article{transform:none!important}.services article .service-copy{zoom:1!important}.services h3{font-size:15px!important}.services p{font-size:13px!important;line-height:1.5!important}
+.shop-intro{width:90%!important;padding:48px 0!important}.shop-tabs{gap:8px!important}.shop-tabs button{font-size:13px!important}.shop-list #shop-grid{gap:24px 12px!important}
+.cart-row>a,.checkout-right .cart-row>a{flex-basis:76px!important}.cart-row{gap:12px!important}.cart-main>h1,.checkout-main h1{font-size:26px!important}.checkout-left .delivery-box{overflow-wrap:anywhere}
+.about-copy,.contact-copy{width:90%!important;padding-top:48px!important}.footer{padding-bottom:32px!important}
+}
