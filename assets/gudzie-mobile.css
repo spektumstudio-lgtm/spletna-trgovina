@@ -27,3 +27,10 @@
 .cart-row>a,.checkout-right .cart-row>a{flex-basis:76px!important}.cart-row{gap:12px!important}.cart-main>h1,.checkout-main h1{font-size:26px!important}.checkout-left .delivery-box{overflow-wrap:anywhere}
 .about-copy,.contact-copy{width:90%!important;padding-top:48px!important}.footer{padding-bottom:32px!important}
 }
+
+/* Mobile feedback: promo detail, neutral menu controls and taller carousel images */
+@media(max-width:850px){
+.promo .promo-rotation .promo-slide .promo-detail{display:block!important;visibility:inherit;min-width:0;padding-left:8px!important}
+.nav .mobile-toggle,.drawer .close{color:#000!important;-webkit-text-fill-color:#000!important}
+.product-carousel .product .photo,.gudzie-package-grid .gudzie-tile-image{aspect-ratio:4/5!important;height:auto!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-color:#f5f5f5!important}
+}
