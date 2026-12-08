@@ -485,4 +485,4 @@ function applyGudzieLanguage(root=document.body){
  const toggle=document.getElementById('language-toggle');toggle.textContent=gudzieLanguage==='en'?'EN':'SL';toggle.setAttribute('aria-label',gudzieLanguage==='en'?'Switch to Slovenian':'Preklopi na angleščino');
 }
 document.getElementById('language-toggle').addEventListener('click',()=>{gudzieLanguage=gudzieLanguage==='en'?'sl':'en';try{localStorage.setItem('gudzie-language',gudzieLanguage)}catch(e){}applyGudzieLanguage()});applyGudzieLanguage();
-</script><script src="assets/gudzie-cookie-notice.js" defer></script></body></html>
+</script><script src="assets/gudzie-cookie-notice.js?v=3" defer></script></body></html>
