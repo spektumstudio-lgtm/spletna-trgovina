@@ -36,3 +36,5 @@
 }
 
 @media(max-width:850px){.drawer a,.drawer a:hover,.drawer a:active,.drawer a:focus,.drawer a:visited,.drawer a[aria-current]{color:#000!important;background-color:transparent!important;-webkit-tap-highlight-color:transparent}#filter-open,#filter-close{color:#000!important;-webkit-text-fill-color:#000!important}#filter-open svg,#filter-close svg{color:#000!important}}
+
+@media(max-width:850px){.drawer{gap:4px!important}.drawer .close{margin-bottom:16px!important}.drawer a{min-height:36px!important;font-weight:400!important}.drawer a:active,.drawer a[aria-current=page]{font-weight:700!important}}
