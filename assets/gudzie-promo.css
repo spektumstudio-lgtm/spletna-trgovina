@@ -1,0 +1,19 @@
+.promo {
+  background: #ad3020 url("gudzie-promo-desktop.png") center / 100% 100% no-repeat;
+  color: #fff;
+}
+
+.promo .promo-slide::after,
+.promo i {
+  background-color: currentColor;
+}
+
+.promo .promo-slide strong {
+  border-right-color: currentColor;
+}
+
+@media (max-width: 850px) {
+  .promo {
+    background-image: url("gudzie-promo-mobile.png");
+  }
+}
