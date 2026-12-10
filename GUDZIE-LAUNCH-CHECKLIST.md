@@ -26,3 +26,13 @@ Public main remains unchanged by these development changes.
 - Private admin SQL migration and operator guide prepared; no dashboard or dispatch automation yet.
 - Analytics/consent and conversion specification, domain cutover checklist, bilingual launch copy and story sequence prepared in launch/. No analytics or domain configured, no posts published.
 - Remaining: external account provisioning, email integration, browser testing, image compression, security/privacy review, actual order test, workflow result verification, domain and production release. Public main unchanged.
+
+## 2026-12-10 staging update
+- [x] Local Node and SQLite tests for existing price validation, bilingual template substitution and HTML escaping, sequential IDs, atomic recipient queue, and duplicate insert/dispatch prevention. Wrangler dry-run compiled the Worker with its templates and dashboard assets.
+- [x] Local Wrangler Worker and D1 accepted synthetic GDZ-001 at 6,00 EUR, returned the same ID on retry, rejected the wrong total and a changed retry, and blocked a different origin and unauthenticated admin.
+- [ ] Staging checkout retry across reload and tabs persists the request ID and a fingerprint, without persisting form values. Verify browser retry, success handling and confirmed total on staging. The public checkout remains disconnected.
+- [ ] Staging Worker and private D1 are pending Cloudflare dashboard sign-in and provisioning, binding and applying the three SQL files. Confirm server catalogue against refreshed storefront after reconciling changes on main.
+- [ ] Transactional email queue and Resend integration are implemented locally. Verify sender domain, configure secret in Worker, test both inbox deliveries in SL/EN, dispatch email and failure/recovery. Product images and full itemized totals in the email need review against the approved design. Formspree contact delivery and acknowledgement still need an end-to-end test.
+- [ ] Admin list, details, status change, tracking and dispatch queue are implemented locally. Configure Cloudflare Access and verify unauthenticated denial, authenticated operation and privacy retention. Verify bot mitigation, monitoring and manual handling of email jobs needing review.
+- [ ] Complete mobile/desktop and bilingual browser regression, performance baseline and visually verified image optimization, SEO review, domain setup, Search Console and consent-gated analytics.
+- [ ] Keep public main and production checkout unchanged until successful staging order and final launch approval.

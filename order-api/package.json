@@ -1,0 +1,9 @@
+{
+  "name": "order-api",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "jose": "6.3.1"
+  }
+}
