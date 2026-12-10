@@ -15,3 +15,7 @@
 - Review seller/privacy disclosures against actual processing, merge reviewed changes and deploy; final domain configuration and post-deploy smoke test.
 
 Public main remains unchanged by these development changes.
+
+## Phase 05 update
+- Draft Worker, D1 schema, trusted 33-SKU catalogue, price and customer validation, request-ID deduplication and checkout integration implemented on development branch.
+- Pending: provision Cloudflare account resources, configure endpoint, persistent retry across reloads, rate limiting, privacy/security controls, email delivery/outbox, operator workflow, automated and live tests. No production order acceptance enabled. See order-api/README.md. Separate order branch is superseded by this draft; review before merging.
