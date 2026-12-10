@@ -36,3 +36,10 @@ Public main remains unchanged by these development changes.
 - [ ] Admin list, details, status change, tracking and dispatch queue are implemented locally. Configure Cloudflare Access and verify unauthenticated denial, authenticated operation and privacy retention. Verify bot mitigation, monitoring and manual handling of email jobs needing review.
 - [ ] Complete mobile/desktop and bilingual browser regression, performance baseline and visually verified image optimization, SEO review, domain setup, Search Console and consent-gated analytics.
 - [ ] Keep public main and production checkout unchanged until successful staging order and final launch approval.
+
+## Cloudflare staging checkpoint
+- [x] Created the existing EU-jurisdiction staging D1 database and applied the order, dispatch and outbox schema. Verified database tables, indexes and triggers through the private D1 console.
+- [x] Existing staging Worker has DB, ORDER_LIMITER (1001, 5 requests/60 seconds), ORDERS_ENABLED=false and TEST_RECIPIENT=gudzie.store@gmail.com. Cloudflare’s active script still showed Hello World before the Git deployment.
+- [x] Added the Wrangler config for the existing staging Worker on the development branch. Cloudflare GitHub installation is available in Builds. Configured the pending connection for repository spletna-trgovina, source branch gudzie-performance, root order-api, preview builds disabled. The connection is pending one-time approval for the Cloudflare-created deployment token.
+- [ ] Verify first Cloudflare build, then recheck DB binding/limiter/vars and configure test checkout origin plus verified Resend sender and encrypted send-only key. Confirm two inbox deliveries and the private record. Keep ORDERS_ENABLED=false until staging access and test email routing are ready.
+- [ ] Before launch verify Formspree and the private D1 console workflow for the operator. Admin UI, SEO, analytics and image work are deferred per launch scope. Prepare separate production resources after staging validation and obtain final approval before changing main or enabling public checkout.
