@@ -13,3 +13,7 @@ This Worker is separate from the public GitHub Pages site. Leave the public fron
 ## Local verification
 
 `node --test *.test.mjs`, `python3 outbox.test.py` and `wrangler deploy --dry-run --config wrangler.example.jsonc`. The latter bundles the existing SL/EN HTML templates and admin assets without publishing.
+
+## Existing Cloudflare staging deployment
+
+Cloudflare Workers Builds is connected to `gudzie-performance` and uses `order-api` as its root. The checked-in `wrangler.jsonc` targets only `gudzie-order-staging` and its existing D1. Preview builds are disabled. Keep production credentials and production D1 separate from this deployment. The runtime registration of `ORDERS_ENABLED` stays `false` until the staging storefront origin and verified test sender are configured. After every deployment, verify the Worker version and runtime bindings in Cloudflare before sending a test order.
