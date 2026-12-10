@@ -19,3 +19,10 @@ Public main remains unchanged by these development changes.
 ## Phase 05 update
 - Draft Worker, D1 schema, trusted 33-SKU catalogue, price and customer validation, request-ID deduplication and checkout integration implemented on development branch.
 - Pending: provision Cloudflare account resources, configure endpoint, persistent retry across reloads, rate limiting, privacy/security controls, email delivery/outbox, operator workflow, automated and live tests. No production order acceptance enabled. See order-api/README.md. Separate order branch is superseded by this draft; review before merging.
+
+## Phases 06–13 update
+- Static inspection of ten pages; translation fallback and demo confirmation fixes; order validation test file and GitHub Actions workflow added. Workflow execution not yet verified.
+- Worker now requires ORDER_LIMITER binding, checks content type, bounds body stream and validates UUID v4. Configure limiter and test before launch; bot protection and persistent retry remain open.
+- Private admin SQL migration and operator guide prepared; no dashboard or dispatch automation yet.
+- Analytics/consent and conversion specification, domain cutover checklist, bilingual launch copy and story sequence prepared in launch/. No analytics or domain configured, no posts published.
+- Remaining: external account provisioning, email integration, browser testing, image compression, security/privacy review, actual order test, workflow result verification, domain and production release. Public main unchanged.
