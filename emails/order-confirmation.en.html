@@ -1,1 +1,58 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Order confirmation {{orderId}} | GUDZIE</title></head><body style="margin:0;background:#f4f4f4;color:#171717;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fff"><tr><td align="center" style="padding:36px 24px;border-bottom:1px solid #222"><a href="https://spektumstudio-lgtm.github.io/spletna-trgovina/" style="color:#111;text-decoration:none;font-size:30px;font-weight:bold;letter-spacing:-1px">GUDZIE</a></td></tr><tr><td style="padding:36px 28px"><h1 style="font-size:30px;line-height:1.15;letter-spacing:-.7px;margin:0 0 24px;font-weight:600">Thank you for your order.</h1><p style="margin:0 0 20px;font-size:15px;line-height:1.65">Hello, {{customerName}}! We have received and confirmed your order. Thank you for supporting our boutique store.</p><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #222;border-bottom:1px solid #222;margin:24px 0"><tr><td style="padding:20px 0;font-size:17px;font-weight:bold">Order summary</td></tr><tr><td style="padding:0 0 16px;font-size:14px">Order number: {{orderId}}</td></tr><tr><td style="padding:0 0 16px;white-space:pre-line;font-size:14px">{{itemsText}}</td></tr><tr><td style="padding:0 0 12px;font-size:14px">Delivery: {{shippingTotal}}</td></tr><tr><td style="padding:0 0 12px;white-space:pre-line;font-size:14px">{{deliveryAddress}}</td></tr><tr><td style="padding:0 0 20px;font-size:16px;font-weight:bold">Total payable: {{orderTotal}}<br><span style="font-size:13px;font-weight:normal">Cash on delivery</span></td></tr></table><p style="margin:0 0 20px;font-size:15px;line-height:1.65">We’ll email you when your order is dispatched.</p><a href="https://spektumstudio-lgtm.github.io/spletna-trgovina/shop.html" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:15px 24px;font-size:13px">BACK TO SHOP</a></td></tr><tr><td style="padding:24px 28px;border-top:1px solid #222;font-size:13px;line-height:1.6">A little gesture, a lot of joy.<br><a style="color:#111" href="mailto:gudzie.store@gmail.com">gudzie.store@gmail.com</a><br>© GUDZIE</td></tr></table></td></tr></table></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Order confirmation {{orderId}} | GUDZIE</title>
+  <style>
+    @media (max-width: 480px) {
+      .gutter { padding-right: 18px !important; padding-left: 18px !important; }
+      .item-photo { width: 42px !important; }
+      .item { padding-right: 12px !important; padding-left: 12px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;background:#fdfdfd;color:#101010;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.55">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fdfdfd">
+      <tr><td align="center" style="height:116px;border-bottom:1px solid #dedede">
+        <img src="cid:gudzie-logo" alt="Gudzie" width="94" style="display:block;color:#b78408;font:24px Georgia,serif">
+      </td></tr>
+      <tr><td class="gutter" style="padding:49px 58px 98px">
+        <h1 style="font-size:19px;line-height:1.3;font-weight:600;margin:0 0 17px">Thank you for your order!</h1>
+        <p style="color:#737373;margin:0 0 25px">We’ve received your order and will get it ready<br>for dispatch as soon as possible.</p>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:13px;border:1px solid #dedede">
+          <tr><td style="padding:18px 22px">Order summary <strong>#{{orderId}}</strong></td></tr>
+        </table>
+        {{itemRows}}
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:13px;border:1px solid #dedede">
+          <tr><td style="padding:16px 22px">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr style="color:#737373"><td>Subtotal</td><td align="right">{{subtotal}}</td></tr>
+              {{discountRow}}
+              <tr style="color:#737373"><td>Shipping</td><td align="right">{{shippingTotal}}</td></tr>
+              <tr><td colspan="2" style="padding:17px 0 15px"><div style="border-top:1px solid #dedede"></div></td></tr>
+              <tr style="font-size:15px"><td>Total</td><td align="right"><strong>{{orderTotal}}</strong></td></tr>
+            </table>
+          </td></tr>
+        </table>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:14px">
+          <tr>
+            <td width="49%" valign="top" style="border:1px solid #dedede;padding:14px 22px 18px" class="item"><strong>Delivery address</strong><br><span style="color:#737373">{{addressLines}}</span></td>
+            <td width="2%" aria-hidden="true">&nbsp;</td>
+            <td width="49%" valign="top" style="border:1px solid #dedede;padding:14px 22px 18px" class="item"><strong>Payment method</strong><br><span style="color:#737373">Cash on delivery</span></td>
+          </tr>
+        </table>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eff0f0">
+          <tr><td align="center" style="padding:20px 10px;font: bold 13px 'Abhaya Libre',Georgia,serif">A little gesture, a lot of joy.</td></tr>
+        </table>
+        <p style="margin:22px 0 8px;text-align:center;font-size:12px"><a style="color:#101010;text-decoration:none" href="mailto:gudzie.store@gmail.com">gudzie.store@gmail.com</a></p>
+        <table role="presentation" align="center" cellpadding="0" cellspacing="0"><tr>
+          <td style="padding-right:3px"><a href="https://www.facebook.com/p/Gudzie-Store-61585308574827/"><img src="cid:gudzie-facebook" alt="Facebook" width="12" style="display:block;border:0"></a></td>
+          <td><a href="https://www.instagram.com/gudzie.store/"><img src="cid:gudzie-instagram" alt="Instagram" width="17" style="display:block;border:0"></a></td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr></table>
+</body>
+</html>
