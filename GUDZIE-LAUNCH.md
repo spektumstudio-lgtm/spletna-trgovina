@@ -55,3 +55,8 @@ All essential tests passed: actual checkout, prices/shipping, durable order, no 
 - **W5 access.** GitHub’s account Pages settings redirected the Cloud Browser to sign-in. Domain ownership TXT verification remains pending an authenticated GitHub owner session. No DNS records were changed.
 
 Owner explicitly confirmed GRAIL z.o.o. is not VAT registered. Company details and VAT status confirmed.
+
+## Latest handoff — supersedes older pending browser tasks
+- Production deployed via Git build (`cd order-api && npm ci`, deploy `cd order-api && npx wrangler deploy`); owner added separate encrypted Resend key and attempted to enable orders. Active version ceb396e3. HTTP editor POST with intended Origin returned 403 ORIGIN. Repo config exact origin is correct; runtime or preview header mismatch remains unverified. Do not weaken origin checks.
+- C2 frontend endpoint wired on exact https://gudzie.si only, commit ddaf457072f79cb7956df3c06e1072c05db1d671; main unchanged. Live endpoint not yet verified.
+- Work ONLY: verify active runtime vars and test recipient, perform controlled POST using actual HTTP client that preserves Origin (not Preview GET), verify D1 and both delivered emails, disable orders immediately after test. Prepare GitHub Pages ownership TXT and DNS/HTTPS, preserve mail records, no cutover until owner approval. Report evidence and blockers here. No code changes, no repeated local/staging tests, no design changes. ChatGPT owns code and release review. If browser policy blocks access, report immediately rather than retrying repeatedly.
