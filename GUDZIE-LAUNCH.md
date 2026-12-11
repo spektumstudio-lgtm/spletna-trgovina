@@ -31,6 +31,8 @@ All essential tests passed: actual checkout, prices/shipping, durable order, no 
 
 2026-12-11 C1: fixed homepage demo cart (08d36526), real confirmation page (6c9dc044) and checkout redirect (a9117093). Browser verification pending W2. Checkout endpoint remains unset pending verified production URL; for isolated staging browser test inject window.GUDZIE_ORDER_API before submitting, using allowed origin and test recipient. Catalog source shows 29 cards and 4 packs, matching backend names/prices; shipping threshold matches. C4: terms/privacy currently name GRAIL z.o.o. and tax/registration details; owner must confirm accuracy and VAT status; privacy needs actual Cloudflare/Resend processing and pending/receipt storage disclosure. Do not treat legal review as complete. No main changes.
 
+2026-12-11 12:16 CET: Owner confirmed company details. VAT status not separately explicit; confirm if needed before release. Privacy processor/storage disclosures updated (9a7f8f3f); checkout input limits aligned (db098238). Browser tests and legal translation consistency remain pending.
+
 ## Work status
 ### 2026-12-11 | Work checkpoint
 
