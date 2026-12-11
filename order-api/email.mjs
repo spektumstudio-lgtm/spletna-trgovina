@@ -55,6 +55,7 @@ export function customerSummary(order, addressLines) {
 export async function sendPending(env, templates, send = fetch) {
   if (!env.RESEND_API_KEY || !env.ORDER_FROM || !env.DB) return;
   const now = Math.floor(Date.now()/1000);
+  const emailNamespace = env.ORDER_EMAIL_NAMESPACE ? 'gudzie/' + env.ORDER_EMAIL_NAMESPACE : 'gudzie';
   // Stop before the provider's 24-hour idempotency window expires.
   await env.DB.prepare(
     "UPDATE order_email SET status='review' WHERE status='pending' AND first_attempt_at<=?"
@@ -93,7 +94,7 @@ export async function sendPending(env, templates, send = fetch) {
       const response = await send('https://api.resend.com/emails',{
         method:'POST',signal:AbortSignal.timeout(15000),headers:{
           Authorization:'Bearer '+env.RESEND_API_KEY,
-          'Content-Type':'application/json','Idempotency-Key':'gudzie/'+row.kind+'/'+row.order_id
+          'Content-Type':'application/json','Idempotency-Key':emailNamespace+'/'+row.kind+'/'+row.order_id
         },body:JSON.stringify({...message,from:env.ORDER_FROM,to:[env.TEST_RECIPIENT || (owner?ownerAddress:customer.email)],
           reply_to:ownerAddress,subject:(env.TEST_RECIPIENT?'TEST | ':'')+message.subject,
           text:[message.subject,fields.customerName,fields.itemsText,fields.shippingTotal,fields.orderTotal,

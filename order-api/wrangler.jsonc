@@ -19,7 +19,8 @@
     "STORE_ORIGIN": "https://gudzie.si",
     "ORDERS_ENABLED": "false",
     "TEST_RECIPIENT": "gudzie.store@gmail.com",
-    "ORDER_FROM": "GUDZIE <narocila@gudzie.si>"
+    "ORDER_FROM": "GUDZIE <narocila@gudzie.si>",
+    "ORDER_EMAIL_NAMESPACE": "production"
   },
   "d1_databases": [
     {
