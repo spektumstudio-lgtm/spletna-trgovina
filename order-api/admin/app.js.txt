@@ -1,0 +1,30 @@
+const $=id=>document.getElementById(id);async function get(path){const r=await fetch(path,{credentials:'same-origin',cache:'no-store'});if(!r.ok)throw Error('Dostop ali povezava ni na voljo.');return r.json()}async function load(){try{$('message').textContent='Nalaganje …';const data=await get('/admin/api/orders');$('rows').replaceChildren();for(const o of data.orders.filter(o=>!$('filter').value||o.status===$('filter').value)){const tr=document.createElement('tr');for(const v of [o.order_id,o.created_at,o.status,(o.total/100).toFixed(2)+' €']){const td=document.createElement('td');td.textContent=v;tr.append(td)}const td=document.createElement('td'),b=document.createElement('button');b.textContent='Odpri';b.onclick=async()=>{try{const d=await get('/admin/api/orders/'+encodeURIComponent(o.order_id));$('data').textContent=JSON.stringify(d,null,2);editOrder(d);$('detail').showModal()}catch(e){$('message').textContent=e.message}};td.append(b);tr.append(td);$('rows').append(tr)}$('message').textContent='Prikaz zadnjih 100 naročil.'}catch(e){$('message').textContent=e.message}}$('refresh').onclick=load;$('filter').onchange=load;$('close').onclick=()=>$('detail').close();load();
+const transitions={received:{processing:'V pripravi',cancelled:'Preklicano'},processing:{dispatched:'Odposlano',cancelled:'Preklicano'},dispatched:{completed:'Zaključeno'}};
+function editOrder(order){
+  const form=$('update'),select=$('next-status'),message=$('update-message');
+  const next=Object.entries(transitions[order.status]||{});
+  form.reset();
+  message.textContent='';
+  select.replaceChildren(...next.map(([value,label])=>new Option(label,value)));
+  form.hidden=!next.length;
+  const showTracking=()=>{
+    const shipping=select.value==='dispatched';
+    $('dispatch').hidden=!shipping;
+    $('carrier').required=$('tracking').required=shipping;
+  };
+  select.onchange=showTracking;
+  showTracking();
+  form.onsubmit=async event=>{
+    event.preventDefault();
+    $('save').disabled=true;
+    try {
+      const result=await fetch('/admin/api/orders/'+encodeURIComponent(order.order_id),{
+        method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({from:order.status,to:select.value,carrier:$('carrier').value,tracking:$('tracking').value})
+      });
+      if(!result.ok)throw Error('Spremembe ni bilo mogoče potrditi. Zaprite okno in osvežite naročila.');
+      $('detail').close();
+      await load();
+    }catch(error){message.textContent=error.message;}finally{$('save').disabled=false;}
+  };
+}

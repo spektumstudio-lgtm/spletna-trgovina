@@ -1,0 +1,19 @@
+name: GUDZIE checks
+on:
+  push:
+    branches: [gudzie-performance]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check order-api/worker.mjs
+      - run: node order-api/core.test.mjs
+      - run: node --test order-api/email.test.mjs
+      - run: python3 order-api/outbox.test.py

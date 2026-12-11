@@ -1,0 +1,43 @@
+{
+  "name": "gudzie-order-staging",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.html",
+        "**/*.js.txt"
+      ],
+      "fallthrough": true
+    }
+  ],
+  "vars": {
+    "TEST_RECIPIENT": "gudzie.store@gmail.com"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gudzie-orders-staging",
+      "database_id": "5e3af468-8223-497d-9747-f40b3d1ab447"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "ORDER_LIMITER",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  }
+}

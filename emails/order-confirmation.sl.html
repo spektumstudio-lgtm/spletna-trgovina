@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Potrditev naročila {{orderId}} | GUDZIE</title>
+  <style>
+    @media (max-width: 480px) {
+      .gutter { padding-right: 18px !important; padding-left: 18px !important; }
+      .item-photo { width: 42px !important; }
+      .item { padding-right: 12px !important; padding-left: 12px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;background:#fdfdfd;color:#101010;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.55">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fdfdfd">
+      <tr><td align="center" style="height:116px;border-bottom:1px solid #dedede">
+        <img src="cid:gudzie-logo" alt="Gudzie" width="94" style="display:block;color:#b78408;font:24px Georgia,serif">
+      </td></tr>
+      <tr><td class="gutter" style="padding:49px 58px 98px">
+        <h1 style="font-size:19px;line-height:1.3;font-weight:600;margin:0 0 17px">Hvala za vaše naročilo!</h1>
+        <p style="color:#737373;margin:0 0 25px">Vaše naročilo smo uspešno prejeli in ga bomo<br>v najkrajšem možnem času pripravili za odpremo.</p>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:13px;border:1px solid #dedede">
+          <tr><td style="padding:18px 22px">Povzetek naročila <strong>#{{orderId}}</strong></td></tr>
+        </table>
+        {{itemRows}}
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:13px;border:1px solid #dedede">
+          <tr><td style="padding:16px 22px">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr style="color:#737373"><td>Vmesni seštevek</td><td align="right">{{subtotal}}</td></tr>
+              {{discountRow}}
+              <tr style="color:#737373"><td>Dostava</td><td align="right">{{shippingTotal}}</td></tr>
+              <tr><td colspan="2" style="padding:17px 0 15px"><div style="border-top:1px solid #dedede"></div></td></tr>
+              <tr style="font-size:15px"><td>Skupaj</td><td align="right"><strong>{{orderTotal}}</strong></td></tr>
+            </table>
+          </td></tr>
+        </table>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:14px">
+          <tr>
+            <td width="49%" valign="top" style="border:1px solid #dedede;padding:14px 22px 18px" class="item"><strong>Naslov za dostavo</strong><br><span style="color:#737373">{{addressLines}}</span></td>
+            <td width="2%" aria-hidden="true">&nbsp;</td>
+            <td width="49%" valign="top" style="border:1px solid #dedede;padding:14px 22px 18px" class="item"><strong>Način plačila</strong><br><span style="color:#737373">Po povzetju</span></td>
+          </tr>
+        </table>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eff0f0">
+          <tr><td align="center" style="padding:20px 10px;font: bold 13px 'Abhaya Libre',Georgia,serif">Majhna pozornost, veliko veselja.</td></tr>
+        </table>
+        <p style="margin:22px 0 8px;text-align:center;font-size:12px"><a style="color:#101010;text-decoration:none" href="mailto:gudzie.store@gmail.com">gudzie.store@gmail.com</a></p>
+        <table role="presentation" align="center" cellpadding="0" cellspacing="0"><tr>
+          <td style="padding-right:3px"><a href="https://www.facebook.com/p/Gudzie-Store-61585308574827/"><img src="cid:gudzie-facebook" alt="Facebook" width="12" style="display:block;border:0"></a></td>
+          <td><a href="https://www.instagram.com/gudzie.store/"><img src="cid:gudzie-instagram" alt="Instagram" width="17" style="display:block;border:0"></a></td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr></table>
+</body>
+</html>

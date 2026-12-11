@@ -1,0 +1,2 @@
+# Domain cutover
+Confirm purchased domain and DNS provider. Preserve existing MX/TXT mail records. Configure GitHub Pages custom domain and provider DNS according to current GitHub instructions; verify domain ownership, HTTPS and redirects before cutover. Update canonical, OG, sitemap, robots, email links, checkout API allowed origin and privacy disclosures. Test apex/www, SSL, mixed content and API CORS. Keep previous DNS records for rollback. Do not create a CNAME file until domain is confirmed.
