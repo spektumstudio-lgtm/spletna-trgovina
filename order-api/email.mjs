@@ -19,7 +19,7 @@ export function renderEmail(template, fields, markup = {}) {
   return {subject, html};
 }
 
-const photoBase = 'https://spektumstudio-lgtm.github.io/spletna-trgovina/';
+const photoBase = 'https://gudzie.si/';
 
 export function customerSummary(order, addressLines) {
   const sl = order.language === 'sl';
