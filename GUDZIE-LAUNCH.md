@@ -73,3 +73,5 @@ Owner explicitly confirmed GRAIL z.o.o. is not VAT registered. Company details a
 - **Pages access follow-up.** After manual takeover, GitHub's signup flow showed the explicit browser access denial “You have been blocked.” No further sign-in attempts or domain changes. The remaining preparation requires the GitHub-generated domain ownership TXT for `gudzie.si` from the existing repository owner account's Pages settings.
 
 - **Pages verification TXT published.** Added the owner-provided TXT at `_github-pages-challenge-spektumstudio-lgtm.gudzie.si` in Cloudflare with automatic TTL. Public DNS returned the exact expected value. GitHub account-level Pages verification now awaits the owner clicking Verify in the existing authenticated session. No routing records changed.
+
+- **Pages ownership confirmed by owner.** The owner confirmed completion of the GitHub account-level Verify step for `gudzie.si` after public DNS resolved the requested TXT. Keep the TXT in place. Routing and HTTPS cutover remain pending release review and explicit launch approval. Public ordering remains disabled.
