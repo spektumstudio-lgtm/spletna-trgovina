@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://spektumstudio-lgtm.github.io/spletna-trgovina/sitemap.xml
+Sitemap: https://gudzie.si/sitemap.xml
