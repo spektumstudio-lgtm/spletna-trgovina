@@ -53,3 +53,5 @@ All essential tests passed: actual checkout, prices/shipping, durable order, no 
 
 - **Production build check.** Wrangler dry-run bundled the production branch with the intended D1, limiter, exact origin, test recipient and disabled checkout. Production revision `db218d1ea775541f80c4e363d9f4b1aa7793063b` isolates Resend idempotency keys so staging and production can each start at GDZ-001. The live production URL still returns the placeholder. Launch requires a verified deployment and successful controlled test. At W6 update production config and runtime to remove TEST_RECIPIENT and enable orders only after the gate. Check that subsequent deploys preserve the launch settings.
 - **W5 access.** GitHub’s account Pages settings redirected the Cloud Browser to sign-in. Domain ownership TXT verification remains pending an authenticated GitHub owner session. No DNS records were changed.
+
+Owner explicitly confirmed GRAIL z.o.o. is not VAT registered. Company details and VAT status confirmed.
