@@ -18,7 +18,7 @@
   "vars": {
     "STORE_ORIGIN": "https://gudzie.si",
     "ORDERS_ENABLED": "true",
-    "TEST_RECIPIENT": "gudzie.store@gmail.com",
+    "TEST_RECIPIENT": "",
     "ORDER_FROM": "GUDZIE <narocila@gudzie.si>",
     "ORDER_EMAIL_NAMESPACE": "production"
   },
@@ -45,4 +45,3 @@
     ]
   }
 }
-
