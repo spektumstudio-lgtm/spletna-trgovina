@@ -351,6 +351,7 @@ const submit=async()=>{
     if(JSON.stringify(JSON.parse(localStorage.getItem('gudzie-cart')||'{}'))===JSON.stringify(cartData))localStorage.removeItem('gudzie-cart');
     localStorage.removeItem(pendingKey);
   }catch{}
+  try{sessionStorage.setItem('gudzie-receipt',JSON.stringify({orderId:result.orderId,total:result.total}));location.href='potrditev.html'}catch{}
   return true;
 };
 try{
