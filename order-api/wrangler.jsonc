@@ -1,5 +1,5 @@
 {
-  "name": "gudzie-order-staging",
+  "name": "gudzie-order-production",
   "main": "worker.mjs",
   "compatibility_date": "2026-12-10",
   "workers_dev": true,
@@ -16,19 +16,22 @@
     }
   ],
   "vars": {
-    "TEST_RECIPIENT": "gudzie.store@gmail.com"
+    "STORE_ORIGIN": "https://gudzie.si",
+    "ORDERS_ENABLED": "false",
+    "TEST_RECIPIENT": "gudzie.store@gmail.com",
+    "ORDER_FROM": "GUDZIE <narocila@gudzie.si>"
   },
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "gudzie-orders-staging",
-      "database_id": "5e3af468-8223-497d-9747-f40b3d1ab447"
+      "database_name": "gudzie-orders-production",
+      "database_id": "07aaf3e0-597e-406c-acad-dc11262e41d9"
     }
   ],
   "ratelimits": [
     {
       "name": "ORDER_LIMITER",
-      "namespace_id": "1001",
+      "namespace_id": "1002",
       "simple": {
         "limit": 5,
         "period": 60
