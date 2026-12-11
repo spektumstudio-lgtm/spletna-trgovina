@@ -75,3 +75,6 @@ Owner explicitly confirmed GRAIL z.o.o. is not VAT registered. Company details a
 - **Pages verification TXT published.** Added the owner-provided TXT at `_github-pages-challenge-spektumstudio-lgtm.gudzie.si` in Cloudflare with automatic TTL. Public DNS returned the exact expected value. GitHub account-level Pages verification now awaits the owner clicking Verify in the existing authenticated session. No routing records changed.
 
 - **Pages ownership confirmed by owner.** The owner confirmed completion of the GitHub account-level Verify step for `gudzie.si` after public DNS resolved the requested TXT. Keep the TXT in place. Routing and HTTPS cutover remain pending release review and explicit launch approval. Public ordering remains disabled.
+
+### ChatGPT release review
+- Final-domain storefront metadata, sitemap and robots updated; English privacy disclosures aligned. GitHub Actions run 48848807098 passed all four checks on 200622d. Production email photo base updated in 67e865b; deployment and final domain asset delivery require verification. No visual changes. Keep orders disabled until HTTPS and controlled storefront test. Before public enablement persist production ORDERS_ENABLED=true and TEST_RECIPIENT empty, verify runtime and real recipients. Main not yet merged.
