@@ -32,7 +32,8 @@ export const productPhotos = {
   "PACK-01": "assets/gudzie-pack-01-01.webp",
   "PACK-02": "assets/gudzie-pack-02-01.webp",
   "PACK-03": "assets/gudzie-pack-03-01.webp",
-  "PACK-04": "assets/gudzie-pack-04-01.webp"
+  "PACK-04": "assets/gudzie-pack-04-01.webp",
+  "PACK-05": "assets/gudzie-pack-05-01.webp"
 };
 
 // Brand marks cropped from the approved artwork for email-client compatibility.

@@ -1,5 +1,5 @@
 (() => {
-  const priceBySize = { 4: 1200, 6: 1700 };
+  const priceBySize = { 4: 1200, 6: 1800 };
   const packs = {
     'PACK-01': {
       name: 'Merry & Bright',
@@ -40,6 +40,17 @@
         { sku: 'ART-11', name: 'Jolly Season', quantity: 2 }
       ],
       gallery: ['01', '02', '03'].map(number => 'assets/gudzie-pack-04-' + number + '.webp')
+    },
+    'PACK-05': {
+      name: 'Christmas Heritage',
+      style: 'vintage',
+      colors: ['red', 'green', 'white', 'gold'],
+      contents: [
+        { sku: 'ART-26', name: 'Red Stripe Christmas', quantity: 2 },
+        { sku: 'ART-29', name: 'Little Christmas Tree', quantity: 2 },
+        { sku: 'ART-27', name: 'Green Christmas', quantity: 2 }
+      ],
+      gallery: ['01', '02', '03', '04'].map(number => 'assets/gudzie-pack-05-' + number + '.webp')
     }
   };
 

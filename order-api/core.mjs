@@ -130,6 +130,10 @@ export const catalog = {
   "PACK-04": {
     "name": "Candy & Cheer",
     "cents": 1200
+  },
+  "PACK-05": {
+    "name": "Christmas Heritage",
+    "cents": 1800
   }
 };
 export function validateOrder(body) {
