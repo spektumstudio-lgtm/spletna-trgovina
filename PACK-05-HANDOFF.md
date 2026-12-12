@@ -1,0 +1,4 @@
+# PACK-05 — Christmas Heritage
+Approved: Vintage, six cards (three motifs × two), EUR 18, red/green/white/gold. Existing design and descriptions unchanged.
+
+Frontend prepared on gudzie-pack-05; motif IDs ART-27/24/28 are provisional guesses and MUST be visually matched against the actual three supplied designs and corrected before release. Upload Gudzie_G-01(2).png, Gudzie_G-02(1).png, Gudzie_G-03(1).png, Gudzie_G-04(1).png as optimized assets/gudzie-pack-05-01.webp through -04.webp respectively. Verify gallery, landing, shop, product page, cart, checkout and SL/EN composition. Production branch already has catalog price 1800 and email photo mapping; verify Cloudflare deployment Ready before merging frontend into main. Sync catalog and email photo mapping into main if needed without altering deployment config. Do not place a real order or change other designs. Merge only after verification. Report commit and deployment status.
