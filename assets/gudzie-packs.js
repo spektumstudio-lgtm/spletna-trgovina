@@ -46,9 +46,9 @@
       style: 'vintage',
       colors: ['red', 'green', 'white', 'gold'],
       contents: [
-        { sku: 'ART-27', name: 'Green Christmas', quantity: 2 },
-        { sku: 'ART-24', name: 'Red Christmas', quantity: 2 },
-        { sku: 'ART-28', name: 'Christmas Spirit', quantity: 2 }
+        { sku: 'ART-26', name: 'Red Stripe Christmas', quantity: 2 },
+        { sku: 'ART-29', name: 'Little Christmas Tree', quantity: 2 },
+        { sku: 'ART-27', name: 'Green Christmas', quantity: 2 }
       ],
       gallery: ['01', '02', '03', '04'].map(number => 'assets/gudzie-pack-05-' + number + '.webp')
     }
