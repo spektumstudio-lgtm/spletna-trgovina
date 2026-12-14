@@ -1,5 +1,5 @@
 (() => {
-  const priceBySize = { 4: 1200, 6: 1800 };
+  const priceBySize = { 4: 850, 6: 1200 };
   const packs = {
     'PACK-01': {
       name: 'Merry & Bright',
