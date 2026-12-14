@@ -1,139 +1,139 @@
 export const catalog = {
   "ART-30": {
     "name": "Ribbons All the Way",
-    "cents": 350
+    "cents": 250
   },
   "ART-29": {
     "name": "Little Christmas Tree",
-    "cents": 350
+    "cents": 250
   },
   "ART-28": {
     "name": "Christmas Spirit",
-    "cents": 350
+    "cents": 250
   },
   "ART-27": {
     "name": "Green Christmas",
-    "cents": 350
+    "cents": 250
   },
   "ART-26": {
     "name": "Red Stripe Christmas",
-    "cents": 350
+    "cents": 250
   },
   "ART-25": {
     "name": "Holiday Ribbons",
-    "cents": 350
+    "cents": 250
   },
   "ART-24": {
     "name": "Red Christmas",
-    "cents": 350
+    "cents": 250
   },
   "ART-23": {
     "name": "Holiday Cheer",
-    "cents": 350
+    "cents": 250
   },
   "ART-22": {
     "name": "Shiny Star",
-    "cents": 350
+    "cents": 250
   },
   "ART-21": {
     "name": "Sparkle Christmas Tree",
-    "cents": 350
+    "cents": 250
   },
   "ART-20": {
     "name": "Holiday Season",
-    "cents": 350
+    "cents": 250
   },
   "ART-19": {
     "name": "Funky Christmas",
-    "cents": 350
+    "cents": 250
   },
   "ART-18": {
     "name": "Simple Christmas",
-    "cents": 350
+    "cents": 250
   },
   "ART-17": {
     "name": "Simple Tree",
-    "cents": 350
+    "cents": 250
   },
   "ART-15": {
     "name": "Snowman",
-    "cents": 350
+    "cents": 250
   },
   "ART-14": {
     "name": "Pinky Christmas",
-    "cents": 350
+    "cents": 250
   },
   "ART-13": {
     "name": "Sparkle",
-    "cents": 350
+    "cents": 250
   },
   "ART-12": {
     "name": "Ho Ho Ho",
-    "cents": 350
+    "cents": 250
   },
   "ART-11": {
     "name": "Jolly Season",
-    "cents": 350
+    "cents": 250
   },
   "ART-10": {
     "name": "Feliz Navidad",
-    "cents": 350
+    "cents": 250
   },
   "ART-09": {
     "name": "Mr. Nut",
-    "cents": 350
+    "cents": 250
   },
   "ART-08": {
     "name": "Jingle Bells",
-    "cents": 350
+    "cents": 250
   },
   "ART-07": {
     "name": "Christmas Joy",
-    "cents": 350
+    "cents": 250
   },
   "ART-06": {
     "name": "Christmas Carol",
-    "cents": 350
+    "cents": 250
   },
   "ART-05": {
     "name": "Christmas Day",
-    "cents": 350
+    "cents": 250
   },
   "ART-04": {
     "name": "The Nutcracker",
-    "cents": 350
+    "cents": 250
   },
   "ART-03": {
     "name": "Christmas Star",
-    "cents": 350
+    "cents": 250
   },
   "ART-02": {
     "name": "Christmas Ball",
-    "cents": 350
+    "cents": 250
   },
   "ART-01": {
     "name": "Christmas Tree",
-    "cents": 350
+    "cents": 250
   },
   "PACK-01": {
     "name": "Merry & Bright",
-    "cents": 1200
+    "cents": 850
   },
   "PACK-02": {
     "name": "Pinkmas",
-    "cents": 1200
+    "cents": 850
   },
   "PACK-03": {
     "name": "Merry in Type",
-    "cents": 1200
+    "cents": 850
   },
   "PACK-04": {
     "name": "Candy & Cheer",
-    "cents": 1200
+    "cents": 850
   },
   "PACK-05": {
     "name": "Christmas Heritage",
-    "cents": 1800
+    "cents": 1200
   }
 };
 export function validateOrder(body) {
